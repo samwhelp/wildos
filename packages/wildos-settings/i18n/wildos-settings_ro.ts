@@ -12063,10 +12063,6 @@
             <translation>Cloudflare criptat</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad criptat</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Personalizat</translation>
         </message>
@@ -15356,6 +15352,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS nu a putut descărca driverul. Verificați dacă sunteți online, apoi încercați din nou.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Imprimanta a fost redenumită</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Acum se numește %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Imprimanta nu a fost redenumită</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15897,6 +15905,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Se creează prima dată când imprimați la această imprimantă.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Redenumire imprimantă</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Schimbă numele afișat aici și la imprimare</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Redenumire</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Numele imprimantei</translation>
         </message>
     </context>
     <context>

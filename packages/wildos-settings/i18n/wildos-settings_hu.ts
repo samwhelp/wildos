@@ -12047,10 +12047,6 @@
             <translation>Cloudflare (titkosított)</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad (titkosított)</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Egyéni</translation>
         </message>
@@ -15328,6 +15324,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>A Wild OS nem tudta letölteni az illesztőprogramját. Ellenőrizze, hogy van-e internetkapcsolat, majd próbálja újra.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Nyomtató átnevezve</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Az új neve %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>A nyomtató nem lett átnevezve</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15869,6 +15877,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Akkor jön létre, amikor először nyomtat ezzel a nyomtatóval.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>A nyomtató átnevezése</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Az itt és a nyomtatáskor látható nevet módosítja</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Átnevezés</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Nyomtató neve</translation>
         </message>
     </context>
     <context>

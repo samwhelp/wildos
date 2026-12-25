@@ -12055,10 +12055,6 @@
             <translation>Cloudflare cifrado</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad cifrado</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Personalizado</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>O Wild OS não conseguiu transferir o controlador. Verifique se está online e tente novamente.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Nome da impressora mudado</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Agora chama-se %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>O nome da impressora não foi mudado</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>É criada na primeira vez que imprimir nesta impressora.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Mudar o nome desta impressora</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Muda o nome que vê aqui e ao imprimir</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Mudar o nome</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Nome da impressora</translation>
         </message>
     </context>
     <context>

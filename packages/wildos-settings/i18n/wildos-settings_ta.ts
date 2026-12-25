@@ -12055,10 +12055,6 @@
             <translation>Cloudflare குறியாக்கப்பட்டது</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad குறியாக்கப்பட்டது</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>தனிப்பயன்</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS ஆல் அதன் இயக்கியைப் பதிவிறக்க முடியவில்லை. நீங்கள் இணையத்தில் உள்ளீர்களா எனச் சரிபார்த்து, மீண்டும் முயலவும்.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>அச்சுப்பொறி மறுபெயரிடப்பட்டது</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>இதன் பெயர் இப்போது %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>அச்சுப்பொறி மறுபெயரிடப்படவில்லை</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>இந்த அச்சுப்பொறியில் முதன்முறை அச்சிடும்போது அது உருவாக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>இந்த அச்சுப்பொறியை மறுபெயரிடு</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>இங்கும் அச்சிடும்போதும் நீங்கள் காணும் பெயரை மாற்றுகிறது</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>மறுபெயரிடு</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>அச்சுப்பொறியின் பெயர்</translation>
         </message>
     </context>
     <context>

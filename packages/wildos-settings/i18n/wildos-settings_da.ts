@@ -12055,10 +12055,6 @@
             <translation>Cloudflare krypteret</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad krypteret</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Brugerdefineret</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS kunne ikke hente dens driver. Tjek, at du er online, og prøv igen.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Printer omdøbt</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Den hedder nu %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Printeren blev ikke omdøbt</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Den oprettes, første gang du udskriver til denne printer.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Omdøb denne printer</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Ændrer det navn, du ser her, og når du udskriver</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Omdøb</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Printerens navn</translation>
         </message>
     </context>
     <context>

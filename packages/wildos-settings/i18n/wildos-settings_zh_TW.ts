@@ -12047,10 +12047,6 @@
             <translation>Cloudflare 加密</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad 加密</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>自訂</translation>
         </message>
@@ -15328,6 +15324,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS 無法下載它的驅動程式。請確認已連上網路，然後再試一次。</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>已重新命名印表機</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>現在名為 %1。</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>未重新命名印表機</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15869,6 +15877,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>第一次使用這台印表機列印時會建立此資料夾。</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>重新命名這部印表機</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>變更你在這裡和列印時看到的名稱</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>重新命名</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>印表機名稱</translation>
         </message>
     </context>
     <context>

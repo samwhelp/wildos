@@ -12055,10 +12055,6 @@
             <translation>Cloudflare verschlüsselt</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad verschlüsselt</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Benutzerdefiniert</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS konnte den Treiber nicht herunterladen. Prüfen Sie, ob Sie online sind, und versuchen Sie es erneut.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Drucker umbenannt</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Er heißt jetzt %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Der Drucker wurde nicht umbenannt</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Er wird angelegt, wenn Sie zum ersten Mal auf diesem Drucker drucken.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Diesen Drucker umbenennen</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Ändert den Namen, den Sie hier und beim Drucken sehen</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Umbenennen</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Name des Druckers</translation>
         </message>
     </context>
     <context>

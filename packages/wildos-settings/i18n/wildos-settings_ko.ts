@@ -12047,10 +12047,6 @@
             <translation>Cloudflare 암호화</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad 암호화</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>사용자 지정</translation>
         </message>
@@ -15328,6 +15324,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS에서 드라이버를 다운로드하지 못했습니다. 온라인 상태인지 확인한 후 다시 시도하세요.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>프린터 이름을 바꿨습니다</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>이제 이름이 %1입니다.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>프린터 이름을 바꾸지 못했습니다</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15869,6 +15877,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>이 프린터로 처음 인쇄할 때 만들어집니다.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>이 프린터 이름 바꾸기</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>여기와 인쇄할 때 보이는 이름을 바꿉니다</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>이름 바꾸기</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>프린터 이름</translation>
         </message>
     </context>
     <context>

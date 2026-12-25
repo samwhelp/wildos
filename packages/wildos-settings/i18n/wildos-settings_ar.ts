@@ -12087,10 +12087,6 @@
             <translation>Cloudflare مشفّر</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad مشفّر</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>مخصص</translation>
         </message>
@@ -15398,6 +15394,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>تعذّر على Wild OS تنزيل برنامج تشغيلها. تأكد من اتصالك بالإنترنت، ثم حاول مرة أخرى.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>تمت إعادة تسمية الطابعة</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>اسمها الآن %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>لم تتم إعادة تسمية الطابعة</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15939,6 +15947,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>يُنشأ عند أول طباعة على هذه الطابعة.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>إعادة تسمية هذه الطابعة</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>يغيّر الاسم الذي تراه هنا وعند الطباعة</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>إعادة التسمية</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>اسم الطابعة</translation>
         </message>
     </context>
     <context>

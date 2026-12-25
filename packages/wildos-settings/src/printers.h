@@ -94,6 +94,8 @@ public:
     Q_INVOKABLE void setDefault(const QString &name, bool announce = true);
     Q_INVOKABLE void printTestPage(const QString &name);
     Q_INVOKABLE void remove(const QString &name);
+    // Changes the name people see. The queue name apps use stays.
+    Q_INVOKABLE void rename(const QString &name, const QString &title);
     Q_INVOKABLE void resume(const QString &name);
     Q_INVOKABLE void cancelJobs(const QString &name);
     Q_INVOKABLE void cancelJob(const QString &name, int job);

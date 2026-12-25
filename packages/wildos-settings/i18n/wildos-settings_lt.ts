@@ -12063,10 +12063,6 @@
             <translation>Cloudflare šifruotas</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad šifruotas</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Pasirinktinis</translation>
         </message>
@@ -15356,6 +15352,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS nepavyko atsisiųsti jo tvarkyklės. Patikrinkite, ar esate prisijungę, ir bandykite dar kartą.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Spausdintuvas pervadintas</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Dabar jo pavadinimas yra %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Spausdintuvas nepervadintas</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15897,6 +15905,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Jis sukuriamas, kai pirmą kartą spausdinate šiuo spausdintuvu.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Pervadinti šį spausdintuvą</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Pakeičia pavadinimą, kurį matote čia ir spausdindami</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Pervadinti</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Spausdintuvo pavadinimas</translation>
         </message>
     </context>
     <context>

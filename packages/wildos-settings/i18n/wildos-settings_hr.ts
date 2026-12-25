@@ -12063,10 +12063,6 @@
             <translation>Cloudflare šifrirano</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad šifrirano</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Prilagođeno</translation>
         </message>
@@ -15356,6 +15352,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS nije mogao preuzeti njegov upravljački program. Provjerite jeste li na mreži pa pokušajte ponovno.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Pisač je preimenovan</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Sada se zove %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Pisač nije preimenovan</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15897,6 +15905,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Stvara se kad prvi put ispisujete na ovom pisaču.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Preimenuj ovaj pisač</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Mijenja naziv koji vidite ovdje i pri ispisu</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Preimenuj</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Naziv pisača</translation>
         </message>
     </context>
     <context>

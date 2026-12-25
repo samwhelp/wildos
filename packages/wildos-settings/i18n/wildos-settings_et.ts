@@ -12055,10 +12055,6 @@
             <translation>Cloudflare krüptitud</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad krüptitud</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Kohandatud</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS ei saanud selle draiverit alla laadida. Kontrollige, et olete võrgus, ja proovige uuesti.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Printer nimetati ümber</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Selle nimi on nüüd %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Printerit ei nimetatud ümber</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>See luuakse siis, kui prindid selle printeriga esimest korda.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Nimeta see printer ümber</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Muudab nime, mida näete siin ja printimisel</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Nimeta ümber</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Printeri nimi</translation>
         </message>
     </context>
     <context>

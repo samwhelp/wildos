@@ -12055,10 +12055,6 @@
             <translation>Κρυπτογραφημένο Cloudflare</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Κρυπτογραφημένο Mullvad</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Προσαρμοσμένο</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Το Wild OS δεν μπόρεσε να κατεβάσει το πρόγραμμα οδήγησής του. Ελέγξτε ότι είστε συνδεδεμένοι και δοκιμάστε ξανά.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Ο εκτυπωτής μετονομάστηκε</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Τώρα ονομάζεται %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Ο εκτυπωτής δεν μετονομάστηκε</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Δημιουργείται την πρώτη φορά που εκτυπώνετε σε αυτόν τον εκτυπωτή.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Μετονομασία αυτού του εκτυπωτή</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Αλλάζει το όνομα που βλέπετε εδώ και κατά την εκτύπωση</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Μετονομασία</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Όνομα εκτυπωτή</translation>
         </message>
     </context>
     <context>

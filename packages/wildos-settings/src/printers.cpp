@@ -804,6 +804,16 @@ void Printers::remove(const QString &name)
           Printers::tr("The printer was not removed"));
 }
 
+void Printers::rename(const QString &name, const QString &title)
+{
+    const QString clean = title.simplified();
+    if (clean.isEmpty()) {
+        return;
+    }
+    admin(name, QStringLiteral("/usr/sbin/lpadmin"), {QStringLiteral("-p"), name, QStringLiteral("-D"), clean}, Printers::tr("Printer renamed"),
+          Printers::tr("It's now called %1.").arg(clean), Printers::tr("The printer was not renamed"));
+}
+
 void Printers::resume(const QString &name)
 {
     admin(name, QStringLiteral("/usr/sbin/cupsenable"), {name}, Printers::tr("Printing resumed"), Printers::tr("Documents waiting for it will print now."),

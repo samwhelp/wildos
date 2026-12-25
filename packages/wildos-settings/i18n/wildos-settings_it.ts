@@ -12055,10 +12055,6 @@
             <translation>Cloudflare crittografato</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad crittografato</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Personalizzato</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS non è riuscito a scaricarne il driver. Controlla di essere online, poi riprova.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Stampante rinominata</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Ora si chiama %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>La stampante non è stata rinominata</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Viene creata la prima volta che stampi con questa stampante.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Rinomina questa stampante</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Cambia il nome che vedi qui e quando stampi</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Rinomina</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Nome della stampante</translation>
         </message>
     </context>
     <context>

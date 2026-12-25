@@ -12055,10 +12055,6 @@
             <translation>Cloudflare cifrado</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad cifrado</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Personalizado</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS no pudo descargar su controlador. Comprueba que tienes conexión e inténtalo de nuevo.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Nombre de la impresora cambiado</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Ahora se llama %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>No se cambió el nombre de la impresora</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Se crea la primera vez que imprimes en esta impresora.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Cambiar el nombre de esta impresora</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Cambia el nombre que ves aquí y al imprimir</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Cambiar nombre</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Nombre de la impresora</translation>
         </message>
     </context>
     <context>

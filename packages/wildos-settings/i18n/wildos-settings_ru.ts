@@ -12063,10 +12063,6 @@
             <translation>Cloudflare, шифрованный</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad, шифрованный</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Другой</translation>
         </message>
@@ -15356,6 +15352,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS не удалось скачать драйвер. Проверьте подключение к интернету и повторите попытку.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Принтер переименован</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Теперь он называется %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Не удалось переименовать принтер</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15897,6 +15905,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Она создаётся при первой печати на этом принтере.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Переименовать этот принтер</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Меняет имя, которое вы видите здесь и при печати</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Переименовать</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Имя принтера</translation>
         </message>
     </context>
     <context>

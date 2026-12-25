@@ -1,3 +1,9 @@
+wildos-settings (0.1.332) trixie; urgency=medium
+
+  * A printer can be renamed on its page in Printers and scanners.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 11:54:09 +0000
+
 wildos-settings (0.1.331) trixie; urgency=medium
 
   * Connecting to an OpenVPN file you add asks only for your password, not

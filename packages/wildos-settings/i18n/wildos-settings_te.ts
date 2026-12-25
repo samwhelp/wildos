@@ -12055,10 +12055,6 @@
             <translation>Cloudflare ఎన్‌క్రిప్ట్ చేయబడింది</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad ఎన్‌క్రిప్ట్ చేయబడింది</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>అనుకూలం</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS దాని డ్రైవర్‌ను డౌన్‌లోడ్ చేయలేకపోయింది. మీరు ఆన్‌లైన్‌లో ఉన్నారో చూసి, మళ్లీ ప్రయత్నించండి.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>ప్రింటర్ పేరు మార్చబడింది</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>ఇప్పుడు దీని పేరు %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>ప్రింటర్ పేరు మార్చబడలేదు</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>ఈ ప్రింటర్‌లో మీరు మొదటిసారి ప్రింట్ చేసినప్పుడు ఇది సృష్టించబడుతుంది.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>ఈ ప్రింటర్ పేరు మార్చు</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>ఇక్కడ మరియు ప్రింట్ చేసేటప్పుడు మీకు కనిపించే పేరును మారుస్తుంది</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>పేరు మార్చు</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>ప్రింటర్ పేరు</translation>
         </message>
     </context>
     <context>

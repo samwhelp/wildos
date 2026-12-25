@@ -12055,10 +12055,6 @@
             <translation>Cloudflare na naka-encrypt</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad na naka-encrypt</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Custom</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Hindi ma-download ng Wild OS ang driver nito. Tiyaking online ka, saka subukang muli.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Napalitan ang pangalan ng printer</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>%1 na ang pangalan nito.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Hindi napalitan ang pangalan ng printer</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Ginagawa ito sa unang beses na mag-print ka sa printer na ito.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Palitan ang pangalan ng printer na ito</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Pinapalitan ang pangalang nakikita mo rito at kapag nagpi-print</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Palitan ang pangalan</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Pangalan ng printer</translation>
         </message>
     </context>
     <context>

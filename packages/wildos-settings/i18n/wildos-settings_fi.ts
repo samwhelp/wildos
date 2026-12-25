@@ -12055,10 +12055,6 @@
             <translation>Cloudflare, salattu</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad, salattu</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Oma</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS ei voinut ladata sen ohjainta. Tarkista, että olet verkossa, ja yritä uudelleen.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Tulostin nimetty uudelleen</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Sen nimi on nyt %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Tulostinta ei nimetty uudelleen</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Se luodaan, kun tulostat tällä tulostimella ensimmäisen kerran.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Nimeä tämä tulostin uudelleen</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Muuttaa nimen, jonka näet täällä ja tulostaessasi</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Nimeä uudelleen</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Tulostimen nimi</translation>
         </message>
     </context>
     <context>

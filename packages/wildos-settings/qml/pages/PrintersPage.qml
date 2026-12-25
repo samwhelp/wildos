@@ -520,6 +520,19 @@ PageScroll {
                 }
 
                 UI.SettingRow {
+                    iconName: "rename"
+                    title: qsTr("Rename this printer")
+                    description: qsTr("Changes the name you see here and when you print")
+
+                    UI.Button {
+                        anchors.verticalCenter: parent.verticalCenter
+                        text: qsTr("Rename")
+                        enabled: Printers.busy.length === 0
+                        onClicked: renameDialog.open()
+                    }
+                }
+
+                UI.SettingRow {
                     iconName: "delete"
                     title: qsTr("Remove this printer")
                     description: qsTr("Apps stop offering it. You can add it again at any time.")
@@ -794,6 +807,44 @@ PageScroll {
             UI.Button {
                 text: qsTr("Cancel")
                 onClicked: addressDialog.close()
+            }
+        ]
+    }
+
+    UI.Dialog {
+        id: renameDialog
+        title: qsTr("Rename this printer")
+        onAboutToShow: {
+            renameField.text = page.printer ? page.printer.info : "";
+            renameField.forceActiveFocus();
+            renameField.selectAll();
+        }
+
+        UI.TextField {
+            id: renameField
+            Accessible.name: qsTr("Printer name")
+            Layout.fillWidth: true
+            maximumLength: 100
+            onAccepted: renameSave.clicked()
+        }
+
+        buttons: [
+            UI.Button {
+                id: renameSave
+                text: qsTr("Rename")
+                kind: "primary"
+                enabled: renameField.text.trim().length > 0 && page.printer !== null && renameField.text.trim() !== page.printer.info
+                onClicked: {
+                    if (!enabled) {
+                        return;
+                    }
+                    renameDialog.close();
+                    Printers.rename(page.selected, renameField.text);
+                }
+            },
+            UI.Button {
+                text: qsTr("Cancel")
+                onClicked: renameDialog.close()
             }
         ]
     }

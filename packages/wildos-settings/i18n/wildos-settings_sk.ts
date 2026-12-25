@@ -12063,10 +12063,6 @@
             <translation>Cloudflare šifrované</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad šifrované</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Vlastné</translation>
         </message>
@@ -15356,6 +15352,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS nemohol stiahnuť jej ovládač. Skontrolujte pripojenie k internetu a skúste to znova.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Tlačiareň sa premenovala</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Teraz sa volá %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Tlačiareň sa nepremenovala</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15897,6 +15905,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Vytvorí sa pri prvej tlači na tejto tlačiarni.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Premenovať túto tlačiareň</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Zmení názov, ktorý vidíte tu a pri tlači</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Premenovať</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Názov tlačiarne</translation>
         </message>
     </context>
     <context>

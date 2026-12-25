@@ -12055,10 +12055,6 @@
             <translation>Cloudflare chiffré</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad chiffré</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Personnalisé</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS n'a pas pu télécharger son pilote. Vérifiez votre connexion, puis réessayez.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Imprimante renommée</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Elle s’appelle maintenant %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>L’imprimante n’a pas été renommée</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Il est créé la première fois que vous imprimez sur cette imprimante.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Renommer cette imprimante</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Change le nom affiché ici et lors de l’impression</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Renommer</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Nom de l’imprimante</translation>
         </message>
     </context>
     <context>

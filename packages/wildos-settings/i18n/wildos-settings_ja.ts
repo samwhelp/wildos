@@ -12047,10 +12047,6 @@
             <translation>Cloudflare (暗号化)</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad (暗号化)</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>カスタム</translation>
         </message>
@@ -15328,6 +15324,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS はドライバーをダウンロードできませんでした。インターネットに接続していることを確認して、もう一度お試しください。</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>プリンターの名前を変更しました</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>新しい名前は %1 です。</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>プリンターの名前を変更できませんでした</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15869,6 +15877,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>このプリンターで初めて印刷したときに作成されます。</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>このプリンターの名前を変更</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>ここと印刷時に表示される名前を変更します</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>名前の変更</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>プリンター名</translation>
         </message>
     </context>
     <context>

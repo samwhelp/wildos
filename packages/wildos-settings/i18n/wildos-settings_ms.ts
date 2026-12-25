@@ -12047,10 +12047,6 @@
             <translation>Cloudflare disulitkan</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad disulitkan</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Tersuai</translation>
         </message>
@@ -15328,6 +15324,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS tidak dapat memuat turun pemacunya. Pastikan anda dalam talian, kemudian cuba lagi.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Pencetak dinamakan semula</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Namanya kini %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Pencetak tidak dinamakan semula</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15869,6 +15877,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Folder dibuat kali pertama anda mencetak ke pencetak ini.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Namakan semula pencetak ini</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Menukar nama yang anda lihat di sini dan semasa mencetak</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Namakan semula</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Nama pencetak</translation>
         </message>
     </context>
     <context>

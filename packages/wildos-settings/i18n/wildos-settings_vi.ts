@@ -12047,10 +12047,6 @@
             <translation>Cloudflare được mã hóa</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad được mã hóa</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Tùy chỉnh</translation>
         </message>
@@ -15328,6 +15324,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS không tải được trình điều khiển của máy in. Hãy kiểm tra kết nối mạng rồi thử lại.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Đã đổi tên máy in</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Tên mới là %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Chưa đổi được tên máy in</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15869,6 +15877,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Thư mục được tạo khi bạn in bằng máy in này lần đầu tiên.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Đổi tên máy in này</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Thay đổi tên bạn thấy ở đây và khi in</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Đổi tên</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Tên máy in</translation>
         </message>
     </context>
     <context>

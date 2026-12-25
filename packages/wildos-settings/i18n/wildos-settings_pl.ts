@@ -12063,10 +12063,6 @@
             <translation>Cloudflare szyfrowany</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad szyfrowany</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Niestandardowy</translation>
         </message>
@@ -15356,6 +15352,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS nie mógł pobrać jej sterownika. Sprawdź, czy masz połączenie z internetem, i spróbuj ponownie.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Zmieniono nazwę drukarki</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Nowa nazwa to %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Nazwa drukarki nie została zmieniona</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15897,6 +15905,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Powstaje przy pierwszym drukowaniu na tej drukarce.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Zmień nazwę tej drukarki</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Zmienia nazwę widoczną tutaj i podczas drukowania</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Zmień nazwę</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Nazwa drukarki</translation>
         </message>
     </context>
     <context>

@@ -12055,10 +12055,6 @@
             <translation>Cloudflare এনক্রিপ্টেড</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad এনক্রিপ্টেড</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>কাস্টম</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS এর ড্রাইভার ডাউনলোড করতে পারেনি। আপনি অনলাইনে আছেন কিনা দেখে আবার চেষ্টা করুন।</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>প্রিন্টারের নাম পরিবর্তন করা হয়েছে</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>এর নাম এখন %1।</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>প্রিন্টারের নাম পরিবর্তন করা যায়নি</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>এই প্রিন্টারে প্রথমবার প্রিন্ট করলে এটি তৈরি হয়।</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>এই প্রিন্টারের নাম পরিবর্তন করুন</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>এখানে এবং প্রিন্ট করার সময় যে নাম দেখেন তা বদলে যায়</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>নাম পরিবর্তন করুন</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>প্রিন্টারের নাম</translation>
         </message>
     </context>
     <context>

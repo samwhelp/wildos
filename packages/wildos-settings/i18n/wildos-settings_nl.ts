@@ -12055,10 +12055,6 @@
             <translation>Cloudflare versleuteld</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad versleuteld</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Aangepast</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS kon het stuurprogramma niet downloaden. Controleer of je online bent en probeer het opnieuw.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Naam van printer gewijzigd</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>De printer heet nu %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>De naam van de printer is niet gewijzigd</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Deze wordt gemaakt als je voor het eerst met deze printer afdrukt.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Naam van deze printer wijzigen</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Wijzigt de naam die je hier en bij het afdrukken ziet</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Naam wijzigen</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Naam van de printer</translation>
         </message>
     </context>
     <context>

@@ -12047,10 +12047,6 @@
             <translation>Cloudflare şifreli</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad şifreli</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Özel</translation>
         </message>
@@ -15328,6 +15324,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>Wild OS sürücüsünü indiremedi. Çevrimiçi olduğunuzdan emin olun, sonra yeniden deneyin.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Yazıcı yeniden adlandırıldı</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Yeni adı %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>Yazıcı yeniden adlandırılamadı</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15869,6 +15877,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Bu yazıcıya ilk kez yazdırdığınızda oluşturulur.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Bu yazıcıyı yeniden adlandır</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Burada ve yazdırırken gördüğünüz adı değiştirir</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Yeniden adlandır</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Yazıcı adı</translation>
         </message>
     </context>
     <context>

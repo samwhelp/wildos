@@ -12055,10 +12055,6 @@
             <translation>Cloudflare criptografado</translation>
         </message>
         <message>
-            <source>Mullvad encrypted</source>
-            <translation>Mullvad criptografado</translation>
-        </message>
-        <message>
             <source>Custom</source>
             <translation>Personalizado</translation>
         </message>
@@ -15342,6 +15338,18 @@
             <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
             <translation>O Wild OS não conseguiu baixar o driver. Verifique se você está on-line e tente novamente.</translation>
         </message>
+        <message>
+            <source>Printer renamed</source>
+            <translation>Impressora renomeada</translation>
+        </message>
+        <message>
+            <source>It's now called %1.</source>
+            <translation>Agora ela se chama %1.</translation>
+        </message>
+        <message>
+            <source>The printer was not renamed</source>
+            <translation>A impressora não foi renomeada</translation>
+        </message>
     </context>
     <context>
         <name>PrintersAdvancedPage</name>
@@ -15883,6 +15891,22 @@
         <message>
             <source>It's made the first time you print to this printer.</source>
             <translation>Ela é criada na primeira vez que você imprime nesta impressora.</translation>
+        </message>
+        <message>
+            <source>Rename this printer</source>
+            <translation>Renomear esta impressora</translation>
+        </message>
+        <message>
+            <source>Changes the name you see here and when you print</source>
+            <translation>Muda o nome que você vê aqui e ao imprimir</translation>
+        </message>
+        <message>
+            <source>Rename</source>
+            <translation>Renomear</translation>
+        </message>
+        <message>
+            <source>Printer name</source>
+            <translation>Nome da impressora</translation>
         </message>
     </context>
     <context>
