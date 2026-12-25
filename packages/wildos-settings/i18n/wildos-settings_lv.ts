@@ -12888,6 +12888,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Video, slaidrādes un viss cits, kas aizpilda ekrānu</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Līdz es tos aizveru</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -20006,6 +20010,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Palaist ekrānsaudzētāju</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Atvērt izpildes lodziņu</translation>
         </message>
     </context>
     <context>

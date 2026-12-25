@@ -12880,6 +12880,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Video's, diavoorstellingen en al het andere dat het scherm vult</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Tot ik ze sluit</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19991,6 +19995,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>De schermbeveiliging starten</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Het venster Uitvoeren openen</translation>
         </message>
     </context>
     <context>

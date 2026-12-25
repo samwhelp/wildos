@@ -41,9 +41,11 @@ PageScroll {
     ]
 
     // 75% goes below what Windows offers, for people who want more on a
-    // 1080p screen than 100% fits.
+    // 1080p screen than 100% fits. Steps of 10% up to 200%, as a quarter at a
+    // time is too coarse for people who pick a size by how well they see;
+    // the recommended one stays a quarter, the cleanest to draw.
     function scaleOptions(current, recommended) {
-        const list = [0.75, 1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3];
+        const list = [0.75, 0.8, 0.9, 1, 1.1, 1.2, 1.25, 1.3, 1.4, 1.5, 1.6, 1.7, 1.75, 1.8, 1.9, 2, 2.25, 2.5, 2.75, 3];
         for (const extra of [recommended, current]) {
             if (!list.some(s => Math.abs(s - extra) < 0.001)) {
                 list.push(extra);

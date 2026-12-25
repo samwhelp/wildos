@@ -12888,6 +12888,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Vaizdo įrašai, skaidrių demonstracijos ir visa kita, kas užpildo ekraną</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Kol juos uždarysiu</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -20006,6 +20010,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Paleisti ekrano užsklandą</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Atidaryti vykdymo langą</translation>
         </message>
     </context>
     <context>

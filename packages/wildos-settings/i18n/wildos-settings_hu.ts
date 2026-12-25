@@ -12872,6 +12872,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Videók, diavetítések és bármi más, ami kitölti a képernyőt</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Amíg be nem zárom őket</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19976,6 +19980,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>A képernyővédő indítása</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>A Futtatás ablak megnyitása</translation>
         </message>
     </context>
     <context>

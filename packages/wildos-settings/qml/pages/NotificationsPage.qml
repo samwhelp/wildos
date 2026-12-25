@@ -253,19 +253,29 @@ PageScroll {
                 UI.ComboBox {
                     anchors.verticalCenter: parent.verticalCenter
                     Accessible.name: qsTr("Keep notifications on screen for")
+                    // 0 is "Until I dismiss them", which Plasma has no time
+                    // for (it stops at two minutes): the toasts read it from
+                    // wildosrc.
+                    property int revision: 0
+                    readonly property bool untilDismissed: revision >= 0 && System.config("wildosrc", "Notifications", "UntilDismissed", false)
                     model: [
                         { value: 5000, text: qsTr("5 seconds") },
                         { value: 7000, text: qsTr("7 seconds") },
                         { value: 15000, text: qsTr("15 seconds") },
                         { value: 30000, text: qsTr("30 seconds") },
                         { value: 60000, text: qsTr("1 minute") }
-                    ].concat([5000, 7000, 15000, 30000, 60000].includes(settings.popupTimeout) ? [] : [{ value: settings.popupTimeout, text: qsTr("%1 seconds").arg(Math.round(settings.popupTimeout / 1000)) }])
-                    readonly property var choice: settings.popupTimeout
+                    ].concat([5000, 7000, 15000, 30000, 60000].includes(settings.popupTimeout) ? [] : [{ value: settings.popupTimeout, text: qsTr("%1 seconds").arg(Math.round(settings.popupTimeout / 1000)) }],
+                        [{ value: 0, text: qsTr("Until I dismiss them") }])
+                    readonly property var choice: untilDismissed ? 0 : settings.popupTimeout
                     currentIndex: model ? model.findIndex(o => o.value === choice) : -1
                     onActivated: index => {
                         const value = model[index].value;
-                        settings.popupTimeout = value;
-                        page.save();
+                        System.setConfig("wildosrc", "Notifications", "UntilDismissed", value === 0);
+                        revision++;
+                        if (value > 0) {
+                            settings.popupTimeout = value;
+                            page.save();
+                        }
                     }
                 }
             }

@@ -12888,6 +12888,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Видео записи, пројекције слајдова и све друго што испуњава екран</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Док их не затворим</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -20006,6 +20010,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Покрени чувар екрана</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Отвори прозор Покрени</translation>
         </message>
     </context>
     <context>

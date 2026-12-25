@@ -12880,6 +12880,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Video, presentazioni e qualsiasi altra cosa che riempie lo schermo</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Finché non le chiudo</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19991,6 +19995,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Avvia il salvaschermo</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Apri la finestra Esegui</translation>
         </message>
     </context>
     <context>

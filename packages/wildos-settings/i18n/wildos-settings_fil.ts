@@ -12880,6 +12880,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Mga video, slideshow at anumang pumupuno sa screen</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Hanggang isara ko ang mga ito</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19991,6 +19995,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Simulan ang screen saver</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Buksan ang Run box</translation>
         </message>
     </context>
     <context>

@@ -12896,6 +12896,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Videoposnetki, diaprojekcije in vse drugo, kar zapolni zaslon</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Dokler jih ne zaprem</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -20021,6 +20025,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Zaženi ohranjevalnik zaslona</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Odpri okno Zaženi</translation>
         </message>
     </context>
     <context>

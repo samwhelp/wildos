@@ -12888,6 +12888,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Videoclipuri, prezentări și orice altceva care umple ecranul</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Până le închid eu</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -20006,6 +20010,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Pornire economizor de ecran</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Deschide caseta Executare</translation>
         </message>
     </context>
     <context>

@@ -12880,6 +12880,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Videot, diaesitykset ja kaikki muu näytön täyttävä</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Kunnes suljen ne</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19991,6 +19995,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Käynnistä näytönsäästäjä</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Avaa Suorita-ruutu</translation>
         </message>
     </context>
     <context>

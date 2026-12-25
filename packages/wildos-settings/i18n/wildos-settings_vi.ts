@@ -12872,6 +12872,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Video, trình chiếu và mọi thứ khác chiếm toàn màn hình</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Cho đến khi tôi đóng</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19976,6 +19980,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Bật trình bảo vệ màn hình</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Mở hộp Chạy</translation>
         </message>
     </context>
     <context>

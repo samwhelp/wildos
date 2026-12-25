@@ -12888,6 +12888,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Videa, prezentace a cokoli dalšího, co vyplňuje obrazovku</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Dokud je nezavřu</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -20006,6 +20010,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Spustit spořič obrazovky</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Otevřít okno Spustit</translation>
         </message>
     </context>
     <context>

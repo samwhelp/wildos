@@ -12880,6 +12880,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Vídeos, apresentações de diapositivos e tudo o que ocupe o ecrã</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Até eu as fechar</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19991,6 +19995,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Iniciar a proteção de ecrã</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Abrir a caixa Executar</translation>
         </message>
     </context>
     <context>

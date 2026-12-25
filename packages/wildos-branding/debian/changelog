@@ -1,3 +1,9 @@
+wildos-branding (0.1.302) trixie; urgency=medium
+
+  * Notifications stay until dismissed when Settings says so (D547).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 17:10:00 +0000
+
 wildos-branding (0.1.301) trixie; urgency=medium
 
   * Win+R opens the new Run box instead of Start, on new accounts and,

@@ -12880,6 +12880,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Видеоклипове, слайдшоута и всичко друго, което запълва екрана</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Докато не ги затворя</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19991,6 +19995,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Пускане на скрийнсейвъра</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Отваряне на прозореца за изпълнение</translation>
         </message>
     </context>
     <context>

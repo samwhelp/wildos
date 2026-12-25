@@ -12872,6 +12872,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>影片、投影片放映和其他佔滿螢幕的內容</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>直到我關閉它們</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19976,6 +19980,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>啟動螢幕保護程式</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>開啟「執行」方塊</translation>
         </message>
     </context>
     <context>

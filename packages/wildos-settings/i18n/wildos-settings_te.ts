@@ -12880,6 +12880,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>వీడియోలు, స్లైడ్‌షోలు మరియు స్క్రీన్‌ను నింపే మరేదైనా</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>నేను మూసివేసే వరకు</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19991,6 +19995,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>స్క్రీన్ సేవర్‌ను ప్రారంభించు</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>రన్ బాక్స్‌ను తెరవండి</translation>
         </message>
     </context>
     <context>

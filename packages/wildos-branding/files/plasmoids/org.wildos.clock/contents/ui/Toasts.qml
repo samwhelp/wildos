@@ -1,6 +1,7 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
+import QtCore
 import QtQuick.Window
 import QtQuick.Templates as T
 import org.kde.plasma.plasmoid
@@ -101,6 +102,18 @@ Item {
     // timeout still at that default means nobody chose one.
     readonly property int defaultTimeout: settings.popupTimeout === 5000 ? 6000 : settings.popupTimeout
 
+    // "Until I dismiss them" in Settings > Notifications. Plasma's own time
+    // stops at two minutes, so this is kept beside it.
+    Settings {
+        id: wildosrc
+        location: StandardPaths.writableLocation(StandardPaths.GenericConfigLocation) + "/wildosrc"
+        category: "Notifications"
+    }
+    function keepsUp(): bool {
+        wildosrc.sync();
+        return String(wildosrc.value("UntilDismissed", "false")) === "true";
+    }
+
     // The screen the taskbar is on, which is where Windows shows toasts.
     readonly property var screenInfo: {
         const screens = Qt.application.screens;
@@ -178,6 +191,10 @@ Item {
             readonly property int notificationId: model.notificationId
             readonly property real created: model.created ? model.created.getTime() : 0
             readonly property bool critical: model.urgency === NotificationManager.Notifications.CriticalUrgency
+            // Read as the toast arrives, so the choice counts from the next
+            // one. Finished copies and small notes still go by themselves.
+            readonly property bool pinned: model.type === NotificationManager.Notifications.NotificationType
+                && model.urgency !== NotificationManager.Notifications.LowUrgency && toasts.keepsUp()
             property int offset: toasts.edgeMargin
             // When a toast above goes, the ones left glide up to their new
             // place. A toast still arriving is put straight where it belongs.
@@ -198,7 +215,7 @@ Item {
 
             readonly property int timeout: {
                 // A copy still going stays up, as Windows' copy window does.
-                if (critical || content.runningJob) {
+                if (critical || content.runningJob || pinned) {
                     return 0;
                 }
                 const own = model.timeout;

@@ -12880,6 +12880,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Videod, slaidiseansid ja kõik muu, mis täidab ekraani</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Kuni ma need sulgen</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19991,6 +19995,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Käivita ekraanisäästja</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Ava käivitamise kast</translation>
         </message>
     </context>
     <context>

@@ -1,3 +1,14 @@
+wildos-settings (0.1.336) trixie; urgency=medium
+
+  * Display scale goes up in steps of 10%, and text size in steps of 5% at
+    first (D561).
+  * Notifications can stay on screen until they are dismissed (D547).
+  * File sharing and the firewall's other servers wait for an update that is
+    running, and refresh a list of packages older than what is installed,
+    instead of failing (D510).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 17:10:00 +0000
+
 wildos-settings (0.1.335) trixie; urgency=medium
 
   * falcones2401, scorpion81 and suiang join the credits in About.

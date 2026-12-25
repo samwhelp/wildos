@@ -12880,6 +12880,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Videoer, lysbildefremvisninger og alt annet som fyller skjermen</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Til jeg lukker dem</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19991,6 +19995,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Start skjermspareren</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Åpne Kjør-boksen</translation>
         </message>
     </context>
     <context>

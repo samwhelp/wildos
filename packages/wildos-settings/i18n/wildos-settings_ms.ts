@@ -12872,6 +12872,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Video, tayangan slaid dan apa sahaja yang memenuhi skrin</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Sehingga saya menutupnya</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19976,6 +19980,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Mulakan penyelamat skrin</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Buka kotak Jalankan</translation>
         </message>
     </context>
     <context>

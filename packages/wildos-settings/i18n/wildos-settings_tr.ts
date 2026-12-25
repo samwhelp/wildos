@@ -12872,6 +12872,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>Videolar, slayt gösterileri ve ekranı dolduran diğer her şey</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>Ben kapatana kadar</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19976,6 +19980,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>Ekran koruyucuyu başlat</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>Çalıştır kutusunu aç</translation>
         </message>
     </context>
     <context>

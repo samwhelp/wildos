@@ -12872,6 +12872,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>비디오, 슬라이드 쇼 등 화면을 가득 채우는 모든 것</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>직접 닫을 때까지</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19976,6 +19980,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>화면 보호기 시작</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>실행 창 열기</translation>
         </message>
     </context>
     <context>

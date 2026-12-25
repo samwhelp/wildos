@@ -12872,6 +12872,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>ビデオ、スライドショーなど、画面いっぱいに表示されるもの</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>自分で閉じるまで</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -19976,6 +19980,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>スクリーン セーバーを開始</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>「ファイル名を指定して実行」を開く</translation>
         </message>
     </context>
     <context>

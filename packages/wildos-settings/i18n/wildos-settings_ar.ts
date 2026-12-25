@@ -12912,6 +12912,10 @@
             <source>Videos, slideshows and anything else filling the screen</source>
             <translation>مقاطع الفيديو وعروض الشرائح وأي شيء آخر يملأ الشاشة</translation>
         </message>
+        <message>
+            <source>Until I dismiss them</source>
+            <translation>حتى أتجاهلها</translation>
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -20051,6 +20055,10 @@
         <message>
             <source>Start the screen saver</source>
             <translation>تشغيل شاشة التوقف</translation>
+        </message>
+        <message>
+            <source>Open the Run box</source>
+            <translation>فتح مربع التشغيل</translation>
         </message>
     </context>
     <context>

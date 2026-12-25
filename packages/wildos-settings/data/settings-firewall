@@ -587,14 +587,16 @@ def apt_install(packages):
 
     def update():
         print("step Getting the list of packages", flush=True)
-        subprocess.run(["apt-get", "update", "-q"], env=env, capture_output=True)
+        subprocess.run(["apt-get", "update", "-q"] + wait, env=env, capture_output=True)
 
+    # An update running in the background is waited for, not failed on.
+    wait = ["-o", "DPkg::Lock::Timeout=180"]
     if not has_lists:
         update()
     for attempt in (1, 2):
         print("step Downloading", flush=True)
         p = subprocess.Popen(["apt-get", "install", "-y", "-q", "--no-install-recommends",
-                              "-o", "APT::Status-Fd=1",
+                              "-o", "APT::Status-Fd=1"] + wait + [
                               "-o", "Dpkg::Options::=--force-confdef", "-o", "Dpkg::Options::=--force-confold"]
                              + packages, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
         errors = []
@@ -617,13 +619,17 @@ def apt_install(packages):
                 print("progress %d" % int(pct / 2 + (50 if parts[0] == "pmstatus" else 0)), flush=True)
         if p.wait() == 0:
             return
-        if attempt == 1 and any("Unable to locate" in e or "404" in e or "Failed to fetch" in e for e in errors):
+        locked = any("Could not get lock" in e or "Unable to acquire" in e for e in errors)
+        # A list of packages older than what is installed fails in many
+        # words: samba needs its libraries at exactly its own version, and
+        # then apt speaks of held broken packages (D510).
+        if attempt == 1 and not locked:
             update()
             continue
         reason = errors[-1].split(":", 1)[1].strip() if errors else "apt-get could not install " + " ".join(packages)
         if "Could not resolve" in reason or "Failed to fetch" in reason or "Temporary failure" in reason:
             fail("It could not be downloaded. Check that this computer is online and try again.")
-        if "Could not get lock" in reason:
+        if locked:
             fail("Another install or update is running. Try again when it has finished.")
         fail(reason)
 
