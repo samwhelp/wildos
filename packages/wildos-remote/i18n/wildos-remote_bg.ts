@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 не отговори на порт %2. Проверете дали е включен и дали SSH работи там.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 затвори връзката веднага. Може да блокира този компютър за кратко. Изчакайте минута и опитайте отново.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>Поставяне все пак</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 може да блокира този компютър за кратко. Изчакайте минута и се свържете отново.</translation>
         </message>
     </context>
     <context>

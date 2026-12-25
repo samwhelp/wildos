@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 ไม่ตอบสนองบนพอร์ต %2 ตรวจสอบว่าเปิดเครื่องอยู่และ SSH ทำงานอยู่ที่นั่น</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 ปิดการเชื่อมต่อทันที อาจกำลังบล็อกพีซีเครื่องนี้ชั่วคราว รอหนึ่งนาทีแล้วลองอีกครั้ง</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>วางต่อไป</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 อาจกำลังบล็อกพีซีเครื่องนี้ชั่วคราว รอหนึ่งนาทีแล้วเชื่อมต่อใหม่</translation>
         </message>
     </context>
     <context>

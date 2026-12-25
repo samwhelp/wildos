@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 ei vastanud pordil %2. Kontrolli, kas see on sisse lülitatud ja kas SSH töötab seal.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 sulges ühenduse kohe. Võib-olla blokeerib see seda arvutit lühikest aega. Oota minut ja proovi uuesti.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>Kleebi ikkagi</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 võib seda arvutit lühikest aega blokeerida. Oota minut ja loo ühendus uuesti.</translation>
         </message>
     </context>
     <context>

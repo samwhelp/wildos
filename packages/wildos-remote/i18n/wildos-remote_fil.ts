@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>Hindi sumagot ang %1 sa port %2. Tiyaking naka-on ito at tumatakbo roon ang SSH.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>Isinara agad ng %1 ang koneksyon. Maaaring hinaharangan nito ang PC na ito nang sandali. Maghintay ng isang minuto at subukan ulit.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>I-paste pa rin</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>Maaaring hinaharangan ng %1 ang PC na ito nang sandali. Maghintay ng isang minuto, saka kumonekta ulit.</translation>
         </message>
     </context>
     <context>

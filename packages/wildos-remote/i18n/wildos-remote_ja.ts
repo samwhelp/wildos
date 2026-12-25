@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 はポート %2 で応答しませんでした。電源が入っていて、SSH が実行されているか確認してください。</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 がすぐに接続を閉じました。この PC を一時的にブロックしている可能性があります。1 分待ってからもう一度お試しください。</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>このまま貼り付ける</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 がこの PC を一時的にブロックしている可能性があります。1 分待ってから再接続してください。</translation>
         </message>
     </context>
     <context>

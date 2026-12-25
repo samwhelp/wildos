@@ -111,16 +111,17 @@ QString shortType(const QString &type)
     return type;
 }
 
-int preference(const QString &type)
+// What ssh-keyscan calls this kind of key, or nothing for one it can't ask
+// for.
+QString scanType(const QString &type)
 {
-    // OpenSSH's own order of preference for host keys.
     if (type == QLatin1String("ssh-ed25519")) {
-        return 0;
+        return QStringLiteral("ed25519");
     }
     if (type.startsWith(QLatin1String("ecdsa"))) {
-        return 1;
+        return QStringLiteral("ecdsa");
     }
-    return 2;
+    return type == QLatin1String("ssh-rsa") ? QStringLiteral("rsa") : QString();
 }
 
 QString datesFile()
@@ -172,61 +173,119 @@ QString HostKeys::fingerprint(const QString &keyLine)
     return {};
 }
 
-void HostKeys::check(const QString &host, int port, const QJSValue &callback)
+void HostKeys::answer(QJSValue callback, const QVariantMap &result)
 {
+    if (callback.isCallable()) {
+        callback.call({qjsEngine(this)->toScriptValue(result)});
+    }
+}
+
+bool HostKeys::refused(const QString &host, int port)
+{
+    const QString name = entryName(host, port);
+    const QDateTime now = QDateTime::currentDateTimeUtc();
+    const QDateTime last = m_refused.value(name);
+    m_refused.insert(name, now);
+    if (last.isValid() && last.secsTo(now) < 60) {
+        return false;
+    }
+    m_lookAgain.insert(name);
+    return true;
+}
+
+// One kind of key at a time, stopping at the first the server has.
+// ssh-keyscan makes a connection for each kind and never signs in, and a
+// server with OpenSSH's PerSourcePenalties blocks this PC for that: three at
+// once were enough to lose the sign-in that followed (remote#1).
+void HostKeys::scan(const QString &host, int port, QStringList types, const std::function<void(const QList<QPair<QString, QString>> &, const QString &)> &done)
+{
+    const QString type = types.takeFirst();
     auto *scan = new QProcess(this);
     scan->setProgram(QStringLiteral("ssh-keyscan"));
     scan->setArguments({QStringLiteral("-T"), QStringLiteral("8"), QStringLiteral("-p"), QString::number(port),
-                        QStringLiteral("-t"), QStringLiteral("ed25519,ecdsa,rsa"), QStringLiteral("--"), host});
-    connect(scan, &QProcess::finished, this, [this, scan, host, port, callback](int, QProcess::ExitStatus) mutable {
+                        QStringLiteral("-t"), type, QStringLiteral("--"), host});
+    connect(scan, &QProcess::finished, this, [this, scan, host, port, types, done](int, QProcess::ExitStatus) {
         scan->deleteLater();
-        const QString name = entryName(host, port);
-        QVariantMap result;
-        result.insert(QStringLiteral("name"), name);
-
-        // What the server offers now, best first.
+        const QString out = QString::fromUtf8(scan->readAllStandardOutput());
+        const QString err = QString::fromUtf8(scan->readAllStandardError()).trimmed();
         QList<QPair<QString, QString>> offered;
-        for (const QByteArray &raw : scan->readAllStandardOutput().split('\n')) {
-            const QStringList f = QString::fromUtf8(raw).trimmed().split(QLatin1Char(' '), Qt::SkipEmptyParts);
+        for (const QString &line : out.split(QLatin1Char('\n'))) {
+            const QStringList f = line.split(QLatin1Char(' '), Qt::SkipEmptyParts);
             if (f.size() >= 3 && !f[0].startsWith(QLatin1Char('#'))) {
                 offered.append({f[1], f[2]});
             }
         }
-        std::sort(offered.begin(), offered.end(), [](const auto &a, const auto &b) {
-            return preference(a.first) < preference(b.first);
-        });
-        if (offered.isEmpty()) {
-            result.insert(QStringLiteral("state"), QStringLiteral("error"));
-            const QString err = QString::fromUtf8(scan->readAllStandardError()).trimmed();
-            result.insert(QStringLiteral("error"), err.contains(QLatin1String("Name or service not known")) || err.contains(QLatin1String("not known"))
-                                                       ? tr("Remote couldn't find %1 on the network. Check the address.").arg(host)
-                                                       : tr("%1 didn't answer on port %2. Check it's switched on and that SSH is running there.").arg(host).arg(port));
-            if (callback.isCallable()) {
-                callback.call({qjsEngine(this)->toScriptValue(result)});
-            }
+        // It said hello but has no key of this kind.
+        const bool answered = out.contains(QLatin1String("SSH-")) || err.contains(QLatin1String("SSH-"));
+        if (offered.isEmpty() && answered && !types.isEmpty()) {
+            this->scan(host, port, types, done);
             return;
         }
+        done(offered, err);
+    });
+    scan->start();
+}
 
-        QList<Entry> known = parse(knownHostsFile());
-        for (Entry &e : parse(QStringLiteral("/etc/ssh/ssh_known_hosts"))) {
-            e.index = -1;
-            known.append(e);
+void HostKeys::check(const QString &host, int port, const QJSValue &callback)
+{
+    const QString name = entryName(host, port);
+    QList<Entry> known = parse(knownHostsFile());
+    for (Entry &e : parse(QStringLiteral("/etc/ssh/ssh_known_hosts"))) {
+        e.index = -1;
+        known.append(e);
+    }
+    QList<Entry> mine;
+    QStringList revokedKeys;
+    for (const Entry &e : std::as_const(known)) {
+        if (!matches(e.patterns, name)) {
+            continue;
         }
-        QList<Entry> mine;
+        if (e.marker == QLatin1String("@revoked")) {
+            revokedKeys.append(e.key);
+        } else if (e.marker.isEmpty()) {
+            mine.append(e);
+        }
+    }
+
+    // ssh compares a key already in known_hosts itself, on the connection it
+    // signs in with, so nothing is asked of the server first. When ssh turns
+    // the key down, refused() has it looked at here.
+    if (!m_lookAgain.remove(name) && !mine.isEmpty()) {
+        answer(callback, {{QStringLiteral("name"), name}, {QStringLiteral("state"), QStringLiteral("known")}});
+        return;
+    }
+
+    // The kinds already known first, so it is those that are compared.
+    QStringList types;
+    for (const Entry &e : std::as_const(mine)) {
+        const QString type = scanType(e.type);
+        if (!type.isEmpty() && !types.contains(type)) {
+            types.append(type);
+        }
+    }
+    for (const QString &type : {QStringLiteral("ed25519"), QStringLiteral("ecdsa"), QStringLiteral("rsa")}) {
+        if (!types.contains(type)) {
+            types.append(type);
+        }
+    }
+
+    scan(host, port, types, [this, host, port, name, mine, revokedKeys, callback](const QList<QPair<QString, QString>> &offered, const QString &err) {
+        QVariantMap result;
+        result.insert(QStringLiteral("name"), name);
+        if (offered.isEmpty()) {
+            result.insert(QStringLiteral("state"), QStringLiteral("error"));
+            const bool turnedAway = err.contains(QLatin1String("reset by peer")) || err.contains(QLatin1String("Connection closed"));
+            result.insert(QStringLiteral("error"), err.contains(QLatin1String("not known"))
+                                                       ? tr("Remote couldn't find %1 on the network. Check the address.").arg(host)
+                                                   : turnedAway
+                                                       ? tr("%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.").arg(host)
+                                                       : tr("%1 didn't answer on port %2. Check it's switched on and that SSH is running there.").arg(host).arg(port));
+            answer(callback, result);
+            return;
+        }
         bool revoked = false;
-        for (const Entry &e : std::as_const(known)) {
-            if (!matches(e.patterns, name)) {
-                continue;
-            }
-            if (e.marker == QLatin1String("@revoked")) {
-                for (const auto &o : std::as_const(offered)) {
-                    revoked |= o.second == e.key;
-                }
-                continue;
-            }
-            if (e.marker.isEmpty()) {
-                mine.append(e);
-            }
+        for (const auto &o : offered) {
+            revoked |= revokedKeys.contains(o.second);
         }
 
         const auto &best = offered.first();
@@ -267,11 +326,8 @@ void HostKeys::check(const QString &host, int port, const QJSValue &callback)
                                         {QStringLiteral("seen"), seen(fp)}});
         }
         result.insert(QStringLiteral("previous"), previous);
-        if (callback.isCallable()) {
-            callback.call({qjsEngine(this)->toScriptValue(result)});
-        }
+        answer(callback, result);
     });
-    scan->start();
 }
 
 bool HostKeys::append(const QString &line)

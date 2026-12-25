@@ -1,22 +1,25 @@
 #pragma once
 
+#include <QDateTime>
+#include <QHash>
 #include <QJSValue>
 #include <QObject>
 #include <QQmlEngine>
+#include <QSet>
 #include <QVariantList>
 #include <QVariantMap>
+
+#include <functional>
 
 // Is this the same server as last time? Host identities for SSH, kept in
 // ~/.ssh/known_hosts like every other SSH program on the PC uses them.
 //
-// Before a terminal connects, Remote asks the server for its keys
-// (ssh-keyscan) and looks them up (ssh-keygen -F, which understands hashed
-// entries and the system's own list). A key seen before connects; a host
-// never seen asks first; a host whose key changed gets the warning
-// (RemoteHostChanged.dc) and nothing is changed unless the person says the
-// server was rebuilt. ssh itself then runs with StrictHostKeyChecking=yes,
-// so whatever the scan saw, the connection only goes ahead with a key in
-// known_hosts: nothing is ever accepted on the way.
+// A host never seen is asked for its key first (ssh-keyscan), and the person
+// decides. A host with a key in known_hosts connects straight away: ssh runs
+// with StrictHostKeyChecking=yes and compares the key itself, so nothing is
+// ever accepted on the way. When ssh turns the key down, the key is looked at
+// here and the warning shown (RemoteHostChanged.dc); nothing is changed
+// unless the person says the server was rebuilt.
 class HostKeys : public QObject
 {
     Q_OBJECT
@@ -47,6 +50,11 @@ public:
     Q_INVOKABLE void reload();
     Q_INVOKABLE bool forget(int index);
 
+    // ssh turned this server's key down, so the next check asks the server
+    // for it. False when that was already done a moment ago, so a key that
+    // is turned down again doesn't go round and round.
+    bool refused(const QString &host, int port);
+
     static QString knownHostsFile();
     static QString entryName(const QString &host, int port);
     // SHA256:... for a key line or a public key file's text.
@@ -60,7 +68,12 @@ private:
     void remember(const QString &fingerprint);
     QString seen(const QString &fingerprint) const;
     bool append(const QString &line);
+    void answer(QJSValue callback, const QVariantMap &result);
+    void scan(const QString &host, int port, QStringList types,
+              const std::function<void(const QList<QPair<QString, QString>> &offered, const QString &error)> &done);
 
+    QSet<QString> m_lookAgain;
+    QHash<QString, QDateTime> m_refused;
     QVariantList m_known;
     bool m_loaded = false;
 };

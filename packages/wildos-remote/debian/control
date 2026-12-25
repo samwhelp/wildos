@@ -29,6 +29,7 @@ Depends:
  ${misc:Depends},
  wildos-ui (>= 0.1.71),
  openssh-client,
+ iproute2,
  libfreerdp3-3 (>= 3.32),
  libfreerdp-client3-3 (>= 3.32),
  qtermwidget-data,

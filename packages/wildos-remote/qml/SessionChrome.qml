@@ -325,6 +325,7 @@ Item {
             anchors.verticalCenter: parent.verticalCenter
             width: parent.width - 46 - endButtons.width - 30
             text: root.tab && root.tab.local ? qsTr("The shell has ended.")
+                : root.tab && root.tab.turnedAway ? qsTr("%1 may be blocking this PC for a short time. Wait a minute, then reconnect.").arg(root.tab.title)
                 : root.tab ? qsTr("The connection to %1 has ended. What ssh said is above.").arg(root.tab.title) : ""
             size: 14
         }

@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 পোর্ট %2-এ সাড়া দেয়নি। এটি চালু আছে কি না এবং সেখানে SSH চলছে কি না দেখুন।</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 সঙ্গে সঙ্গে সংযোগ বন্ধ করে দিয়েছে। এটি হয়তো অল্প সময়ের জন্য এই পিসিকে ব্লক করছে। এক মিনিট অপেক্ষা করে আবার চেষ্টা করুন।</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>তবুও পেস্ট করুন</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 হয়তো অল্প সময়ের জন্য এই পিসিকে ব্লক করছে। এক মিনিট অপেক্ষা করে আবার সংযোগ করুন।</translation>
         </message>
     </context>
     <context>

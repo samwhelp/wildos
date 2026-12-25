@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 在端口 %2 上没有响应。请检查它是否已开机，以及其上的 SSH 是否在运行。</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 立即关闭了连接。它可能暂时阻止了这台电脑。请等一分钟再试。</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>仍然粘贴</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 可能暂时阻止了这台电脑。请等一分钟再重新连接。</translation>
         </message>
     </context>
     <context>

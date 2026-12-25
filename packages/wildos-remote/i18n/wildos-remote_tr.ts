@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1, %2 numaralı bağlantı noktasında yanıt vermedi. Açık olduğunu ve orada SSH'nin çalıştığını denetleyin.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 bağlantıyı hemen kapattı. Bu bilgisayarı kısa bir süre engelliyor olabilir. Bir dakika bekleyip yeniden deneyin.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>Yine de yapıştır</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 bu bilgisayarı kısa bir süre engelliyor olabilir. Bir dakika bekleyin, sonra yeniden bağlanın.</translation>
         </message>
     </context>
     <context>

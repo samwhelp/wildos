@@ -35,6 +35,7 @@ class SessionTab : public QObject
     Q_PROPERTY(QString latency READ latency NOTIFY changed)
     Q_PROPERTY(QString size READ size NOTIFY changed)
     Q_PROPERTY(bool ended READ ended NOTIFY changed)
+    Q_PROPERTY(bool turnedAway READ turnedAway NOTIFY changed)
     Q_PROPERTY(bool filesOpen READ filesOpen NOTIFY changed)
     Q_PROPERTY(bool split READ split NOTIFY changed)
     Q_PROPERTY(FileBrowser *files READ files CONSTANT)
@@ -56,6 +57,9 @@ public:
     QString latency() const { return m_latency; }
     QString size() const;
     bool ended() const;
+    // The server closed the connection before ssh could say hello, as one
+    // blocking this PC for a while does.
+    bool turnedAway() const { return m_turnedAway; }
     bool filesOpen() const { return m_filesOpen; }
     bool split() const { return m_views.size() > 1; }
     FileBrowser *files() const { return m_files; }
@@ -92,6 +96,8 @@ Q_SIGNALS:
     // A paste of this many lines waits for answerPaste.
     void pasteConfirmationNeeded(int lines);
     void endedChanged();
+    // ssh didn't accept the server's key; the warning says why.
+    void keyRefused(const QString &hostId);
 
 private:
     TerminalView *makeView(bool first);
@@ -99,7 +105,9 @@ private:
     // A token for one ssh (AskPass), and the check that its password worked.
     QString signInToken();
     void confirmSignIn(const std::shared_ptr<SignIn> &signIn, int watch, const QString &password, bool save, int tries);
-    void measureLatency();
+    void measureLatency(TerminalView *view, int tries);
+    // Notices a server that turned ssh away before anyone signed in.
+    void watchStart(TerminalView *view);
 
     QString m_title;
     QString m_colour;
@@ -112,6 +120,7 @@ private:
     QStringList m_forwards;
     QString m_latency;
     bool m_filesOpen = false;
+    bool m_turnedAway = false;
     QWidget *m_page = nullptr;
     QSplitter *m_splitter = nullptr;
     QList<TerminalView *> m_views;

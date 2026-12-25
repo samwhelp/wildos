@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1이(가) 포트 %2에서 응답하지 않습니다. 전원이 켜져 있고 SSH가 실행 중인지 확인하세요.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1에서 연결을 바로 닫았습니다. 이 PC를 잠시 차단하고 있을 수 있습니다. 1분 기다린 후 다시 시도하세요.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>그래도 붙여넣기</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1에서 이 PC를 잠시 차단하고 있을 수 있습니다. 1분 기다린 후 다시 연결하세요.</translation>
         </message>
     </context>
     <context>

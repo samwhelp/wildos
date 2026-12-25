@@ -1,6 +1,7 @@
 #include "sessionwindow.h"
 #include "askpass.h"
 #include "filebrowser.h"
+#include "hostkeys.h"
 #include "hosts.h"
 #include "keychain.h"
 #include "paths.h"
@@ -11,7 +12,6 @@
 
 #include <QClipboard>
 #include <QDesktopServices>
-#include <QElapsedTimer>
 #include <QGuiApplication>
 #include <QPainter>
 #include <QPainterPath>
@@ -20,10 +20,10 @@
 #include <QQmlEngine>
 #include <QQuickItem>
 #include <QQuickWidget>
+#include <QRegularExpression>
 #include <QShortcut>
 #include <QSplitter>
 #include <QStackedWidget>
-#include <QTcpSocket>
 #include <QTimer>
 #include <QVBoxLayout>
 #include <QWindow>
@@ -71,7 +71,6 @@ SessionTab::SessionTab(const QVariantMap &host, QObject *parent)
         }
         m_passwordKey = hosts->passwordKey(host);
         m_files = new FileBrowser(m_title, this);
-        measureLatency();
     }
     makeView(true);
 }
@@ -143,6 +142,10 @@ TerminalView *SessionTab::makeView(bool first)
         connect(view, &QObject::destroyed, AskPass::instance(), [token] {
             AskPass::instance()->release(token);
         });
+        watchStart(view);
+        if (first) {
+            measureLatency(view, 0);
+        }
     }
     m_splitter->addWidget(view);
     m_views.append(view);
@@ -177,6 +180,30 @@ TerminalView *SessionTab::makeView(bool first)
         Q_EMIT endedChanged();
     });
     return view;
+}
+
+void SessionTab::watchStart(TerminalView *view)
+{
+    // Only what ssh says before the server has let anyone in, and ssh's own
+    // words are always in English.
+    auto said = std::make_shared<QString>();
+    connect(view, &QTermWidget::receivedData, this, [said](const QString &text) {
+        if (said->size() < 4096) {
+            *said += text;
+        }
+    });
+    connect(view, &TerminalView::exitedChanged, this, [this, view, said] {
+        // ssh's last words can come through just after it has gone.
+        QTimer::singleShot(300, view, [this, said] {
+            m_turnedAway = said->contains(QLatin1String("kex_exchange_identification"))
+                && (said->contains(QLatin1String("reset by peer")) || said->contains(QLatin1String("closed by remote host")));
+            Hosts *hosts = Hosts::instance();
+            if (said->contains(QLatin1String("Host key verification failed")) && HostKeys::instance()->refused(hosts->hostName(m_host), hosts->port(m_host))) {
+                Q_EMIT keyRefused(m_hostId);
+            }
+            Q_EMIT changed();
+        });
+    });
 }
 
 TerminalView *SessionTab::current() const
@@ -226,6 +253,7 @@ void SessionTab::reconnect()
         v->deleteLater();
     }
     m_views.clear();
+    m_turnedAway = false;
     makeView(true);
     focusTerminal();
     if (m_files && m_filesOpen) {
@@ -342,29 +370,38 @@ void SessionTab::copyLink()
     }
 }
 
-void SessionTab::measureLatency()
+void SessionTab::measureLatency(TerminalView *view, int tries)
 {
-    // One TCP handshake, timed, when the tab opens: the round trip to the
-    // server, without keeping anything open.
-    auto *socket = new QTcpSocket(this);
-    auto *clock = new QElapsedTimer;
-    clock->start();
-    // Looking the name up isn't the round trip.
-    connect(socket, &QTcpSocket::hostFound, this, [clock] {
-        clock->restart();
+    // The round trip the kernel measured on ssh's own connection. A
+    // connection opened just to time it would count against this PC on a
+    // server that blocks those who connect without signing in (remote#1).
+    // A tab sharing another's connection has none of its own to read.
+    QTimer::singleShot(1000, view, [this, view, tries] {
+        if (view->exited()) {
+            return;
+        }
+        auto *sockets = new QProcess(view);
+        connect(sockets, &QProcess::finished, this, [this, view, sockets, tries] {
+            sockets->deleteLater();
+            const QString mine = QStringLiteral("pid=%1,").arg(view->getShellPID());
+            const QStringList lines = QString::fromUtf8(sockets->readAllStandardOutput()).split(QLatin1Char('\n'));
+            static const QRegularExpression rtt(QStringLiteral("\\brtt:([0-9.]+)/"));
+            for (qsizetype i = 0; i + 1 < lines.size(); ++i) {
+                if (!lines[i].contains(mine)) {
+                    continue;
+                }
+                if (const auto m = rtt.match(lines[i + 1]); m.hasMatch()) {
+                    m_latency = tr("%1 ms").arg(std::max(1, qRound(m.captured(1).toDouble())));
+                    Q_EMIT changed();
+                    return;
+                }
+            }
+            if (tries < 10) {
+                measureLatency(view, tries + 1);
+            }
+        });
+        sockets->start(QStringLiteral("ss"), {QStringLiteral("-Htinp"), QStringLiteral("state"), QStringLiteral("established")});
     });
-    connect(socket, &QTcpSocket::connected, this, [this, socket, clock] {
-        m_latency = tr("%1 ms").arg(std::max<qint64>(1, clock->elapsed()));
-        delete clock;
-        socket->abort();
-        socket->deleteLater();
-        Q_EMIT changed();
-    });
-    connect(socket, &QTcpSocket::errorOccurred, this, [socket, clock] {
-        delete clock;
-        socket->deleteLater();
-    });
-    socket->connectToHost(Hosts::instance()->hostName(m_host), quint16(Hosts::instance()->port(m_host)));
 }
 
 // One ssh's sign-in. The first password prompt is answered from the
@@ -595,6 +632,11 @@ void SessionWindow::open(const QVariantMap &host)
             updateMask();
             Q_EMIT layoutChanged();
         }
+    });
+    connect(tab, &SessionTab::keyRefused, this, [this](const QString &hostId) {
+        // The home window comes forward with the warning.
+        Q_EMIT homeRequested(QString());
+        Q_EMIT homeRequested(hostId);
     });
     m_tabs.append(tab);
     Q_EMIT tabsChanged();

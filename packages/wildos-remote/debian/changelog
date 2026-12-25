@@ -1,3 +1,13 @@
+wildos-remote (0.1.28) trixie; urgency=medium
+
+  * Signing in to a server over SSH takes one connection. Reading the server's
+    key and timing the connection opened up to four more without signing in,
+    and a server that blocks those then turned Remote away (remote#1).
+  * The bar with Reconnect comes up when a connection ends. It never did.
+  * A tab says so when the server seems to be blocking this PC for a while.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 16:45:00 +0000
+
 wildos-remote (0.1.27) trixie; urgency=medium
 
   * In a terminal session, typing goes to the terminal again after a

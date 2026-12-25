@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>„%1“ neatsakė prievade %2. Patikrinkite, ar jis įjungtas ir ar ten veikia SSH.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 iš karto nutraukė ryšį. Galbūt jis trumpam blokuoja šį kompiuterį. Palaukite minutę ir bandykite dar kartą.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>Vis tiek įklijuoti</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 galbūt trumpam blokuoja šį kompiuterį. Palaukite minutę ir prisijunkite iš naujo.</translation>
         </message>
     </context>
     <context>

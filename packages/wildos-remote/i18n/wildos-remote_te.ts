@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 పోర్ట్ %2లో స్పందించలేదు. అది ఆన్‌లో ఉందో లేదో మరియు అక్కడ SSH నడుస్తోందో లేదో తనిఖీ చేయండి.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 వెంటనే కనెక్షన్‌ను మూసివేసింది. అది కొంతసేపు ఈ PCని బ్లాక్ చేస్తుండవచ్చు. ఒక నిమిషం ఆగి మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>అయినా అతికించు</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 కొంతసేపు ఈ PCని బ్లాక్ చేస్తుండవచ్చు. ఒక నిమిషం ఆగి, మళ్లీ కనెక్ట్ చేయండి.</translation>
         </message>
     </context>
     <context>

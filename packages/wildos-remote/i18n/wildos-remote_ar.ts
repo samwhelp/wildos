@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>لم يستجب %1 على المنفذ %2. تحقق من أنه قيد التشغيل وأن SSH يعمل عليه.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>أغلق %1 الاتصال فورًا. ربما يحظر هذا الكمبيوتر لفترة قصيرة. انتظر دقيقة ثم حاول مرة أخرى.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>لصق على أي حال</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>ربما يحظر %1 هذا الكمبيوتر لفترة قصيرة. انتظر دقيقة ثم أعد الاتصال.</translation>
         </message>
     </context>
     <context>

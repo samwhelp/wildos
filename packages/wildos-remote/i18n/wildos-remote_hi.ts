@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 ने पोर्ट %2 पर जवाब नहीं दिया। जाँचें कि वह चालू है और वहाँ SSH चल रहा है।</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 ने कनेक्शन तुरंत बंद कर दिया। हो सकता है कि वह थोड़ी देर के लिए इस पीसी को रोक रहा हो। एक मिनट रुकें और फिर कोशिश करें।</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>फिर भी चिपकाएँ</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>हो सकता है कि %1 थोड़ी देर के लिए इस पीसी को रोक रहा हो। एक मिनट रुकें, फिर दोबारा कनेक्ट करें।</translation>
         </message>
     </context>
     <context>

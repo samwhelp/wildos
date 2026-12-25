@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 nije odgovorio na portu %2. Provjerite je li uključen i radi li tamo SSH.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 je odmah zatvorio vezu. Možda nakratko blokira ovo računalo. Pričekajte minutu i pokušajte ponovno.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>Ipak zalijepi</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 možda nakratko blokira ovo računalo. Pričekajte minutu, a zatim se ponovno povežite.</translation>
         </message>
     </context>
     <context>

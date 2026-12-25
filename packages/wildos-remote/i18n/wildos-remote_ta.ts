@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 போர்ட் %2 இல் பதிலளிக்கவில்லை. அது இயக்கத்தில் இருக்கிறதா என்றும் அங்கே SSH இயங்குகிறதா என்றும் சரிபார்க்கவும்.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 உடனடியாக இணைப்பை மூடியது. அது இந்தக் கணினியைச் சிறிது நேரம் தடுத்திருக்கலாம். ஒரு நிமிடம் காத்திருந்து மீண்டும் முயலவும்.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>இருந்தாலும் ஒட்டு</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 இந்தக் கணினியைச் சிறிது நேரம் தடுத்திருக்கலாம். ஒரு நிமிடம் காத்திருந்து மீண்டும் இணைக்கவும்.</translation>
         </message>
     </context>
     <context>

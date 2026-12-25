@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 no ha respost al port %2. Comprova que està encès i que hi funciona l'SSH.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 ha tancat la connexió de seguida. Pot ser que estigui blocant aquest PC durant una estona. Espera un minut i torna-ho a provar.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>Enganxa igualment</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>Pot ser que %1 estigui blocant aquest PC durant una estona. Espera un minut i torna a connectar.</translation>
         </message>
     </context>
     <context>

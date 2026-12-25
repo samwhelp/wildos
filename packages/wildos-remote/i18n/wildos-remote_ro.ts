@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 nu a răspuns pe portul %2. Verificați dacă este pornit și dacă SSH rulează acolo.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 a închis conexiunea imediat. Este posibil să blocheze acest PC pentru scurt timp. Așteaptă un minut și încearcă din nou.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>Lipire oricum</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>Este posibil ca %1 să blocheze acest PC pentru scurt timp. Așteaptă un minut, apoi reconectează-te.</translation>
         </message>
     </context>
     <context>

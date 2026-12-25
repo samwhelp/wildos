@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>A(z) %1 nem válaszolt a(z) %2 porton. Ellenőrizze, hogy be van-e kapcsolva, és fut-e rajta az SSH.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>A(z) %1 azonnal lezárta a kapcsolatot. Lehet, hogy rövid ideig letiltja ezt a számítógépet. Várj egy percet, és próbáld újra.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>Beillesztés mindenképp</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>Lehet, hogy a(z) %1 rövid ideig letiltja ezt a számítógépet. Várj egy percet, majd csatlakozz újra.</translation>
         </message>
     </context>
     <context>

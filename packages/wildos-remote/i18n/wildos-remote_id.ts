@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 tidak menjawab di port %2. Periksa apakah menyala dan SSH berjalan di sana.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 langsung menutup koneksi. Mungkin PC ini sedang diblokir sebentar. Tunggu satu menit dan coba lagi.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>Tetap tempel</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 mungkin memblokir PC ini sebentar. Tunggu satu menit, lalu sambungkan lagi.</translation>
         </message>
     </context>
     <context>

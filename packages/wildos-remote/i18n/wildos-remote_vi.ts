@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 không phản hồi trên cổng %2. Hãy kiểm tra máy đã bật và SSH đang chạy trên đó.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 đã đóng kết nối ngay lập tức. Có thể máy này đang bị chặn trong chốc lát. Hãy đợi một phút rồi thử lại.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>Vẫn dán</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 có thể đang chặn máy này trong chốc lát. Hãy đợi một phút rồi kết nối lại.</translation>
         </message>
     </context>
     <context>

@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 ei vastannut portissa %2. Tarkista, että se on päällä ja että SSH on siellä käynnissä.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 sulki yhteyden heti. Se saattaa estää tämän tietokoneen hetkeksi. Odota minuutti ja yritä uudelleen.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>Liitä silti</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 saattaa estää tämän tietokoneen hetkeksi. Odota minuutti ja yhdistä uudelleen.</translation>
         </message>
     </context>
     <context>

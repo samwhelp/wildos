@@ -851,6 +851,10 @@
             <source>%1 didn't answer on port %2. Check it's switched on and that SSH is running there.</source>
             <translation>%1 não respondeu na porta %2. Verifique se está ligado e se o SSH está em execução.</translation>
         </message>
+        <message>
+            <source>%1 closed the connection straight away. It may be blocking this PC for a short time. Wait a minute and try again.</source>
+            <translation>%1 fechou a ligação de imediato. Pode estar a bloquear este PC por pouco tempo. Aguarde um minuto e tente novamente.</translation>
+        </message>
     </context>
     <context>
         <name>HostsPage</name>
@@ -1724,6 +1728,10 @@
         <message>
             <source>Paste anyway</source>
             <translation>Colar mesmo assim</translation>
+        </message>
+        <message>
+            <source>%1 may be blocking this PC for a short time. Wait a minute, then reconnect.</source>
+            <translation>%1 pode estar a bloquear este PC por pouco tempo. Aguarde um minuto e volte a ligar.</translation>
         </message>
     </context>
     <context>

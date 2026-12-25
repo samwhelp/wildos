@@ -54,8 +54,10 @@ TerminalView::TerminalView(const QString &program, const QStringList &args, cons
     setMotionAfterPasting(2);
     setScrollBarPosition(QTermWidget::ScrollBarRight);
     setMargin(8);
-    // The output stays when ssh ends, so the reason can be read.
-    setAutoClose(false);
+    // Says when ssh ends; without it the widget keeps that to itself, and the
+    // bar with Reconnect never came up. What ssh said stays in view either
+    // way, as nothing here closes the pane.
+    setAutoClose(true);
     if (QScrollBar *bar = findChild<QScrollBar *>()) {
         bar->setAttribute(Qt::WA_TranslucentBackground);
         bar->setAutoFillBackground(false);
