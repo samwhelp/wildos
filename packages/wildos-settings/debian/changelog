@@ -1,3 +1,10 @@
+wildos-settings (0.1.333) trixie; urgency=medium
+
+  * A page opened from Gaming, or any other section that lists it, says so
+    in its title, so the steps there lead back to where you were.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 12:22:59 +0000
+
 wildos-settings (0.1.332) trixie; urgency=medium
 
   * A printer can be renamed on its page in Printers and scanners.

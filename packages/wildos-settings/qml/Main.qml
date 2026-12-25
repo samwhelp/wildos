@@ -15,11 +15,16 @@ UI.AppWindow {
 
     required property string startPage
     property string currentId: ""
-    // Pages visited before this one, newest last. Back takes one step down
-    // it, as Back does in Windows 11 Settings.
+    // The steps to this page, ending with it: what the title shows. Usually
+    // where the page lives, but a page listed in a second section, such as
+    // Graphics driver in Gaming, reads as part of the one it was opened from.
+    property var trail: []
+    // The trails of the pages visited before this one, newest last. Back
+    // takes one step down it, as Back does in Windows 11 Settings.
     property var history: []
     property string pendingId: ""
     property bool pendingBack: false
+    property var pendingTrail: null
     readonly property var searchFound: Pages.find(search.text)
     // What the results list shows: the last results stay while the list
     // fades out, so it does not collapse on its way.
@@ -50,7 +55,31 @@ UI.AppWindow {
         openPage(id, false);
     }
 
-    function openPage(id, fromHistory) {
+    // The steps to a page opened from a row on the current one. A section
+    // keeps the pages it lists, wherever else they live; a link on an inner
+    // page leads to where the other page lives.
+    function trailTo(id) {
+        const home = Pages.trail(id);
+        const at = home.indexOf(currentId);
+        if (at >= 0) {
+            return trail.concat(home.slice(at + 1));
+        }
+        const section = trail.length === 1 && currentId !== "home";
+        return section && home.length > 1 ? trail.concat([id]) : home;
+    }
+
+    // For the rows inside pages (Navigator.open).
+    function openFromPage(id) {
+        const known = Pages.all[id] !== undefined && Pages.exists(id) && id !== currentId;
+        openPage(id, false, known ? trailTo(id) : null);
+    }
+
+    // A step in the title: that page, by the same steps that led to it.
+    function openStep(index) {
+        openPage(trail[index], false, trail.slice(0, index + 1));
+    }
+
+    function openPage(id, fromHistory, steps) {
         if (id === "signin-wallet") {
             Navigator.request = "wallet";
         }
@@ -104,16 +133,19 @@ UI.AppWindow {
         if (pageLoader.item && pageLoader.item.dirty) {
             pendingId = id;
             pendingBack = fromHistory === true;
+            pendingTrail = steps || null;
             unsavedDialog.open();
             return;
         }
+        const nextTrail = steps || Pages.trail(id);
         // The step back is only used up once the page really changes, so
         // "Stay on this page" in the unsaved changes dialog keeps it.
         if (fromHistory === true) {
             history = history.slice(0, -1);
         } else if (currentId.length > 0) {
-            history = history.concat([currentId]).slice(-50);
+            history = history.concat([trail]).slice(-50);
         }
+        trail = nextTrail;
         currentId = id;
         pageLoader.sourceComponent = null;
         pageLoader.source = "";
@@ -158,14 +190,16 @@ UI.AppWindow {
         // A step can lead nowhere by now: a page whose KDE module has been
         // removed since, which would otherwise leave Back stuck on Home.
         while (history.length > 0) {
-            const previous = Pages.resolve(history[history.length - 1]);
+            const steps = history[history.length - 1];
+            const previous = steps[steps.length - 1];
             if (previous !== currentId && Pages.exists(previous)) {
                 break;
             }
             history = history.slice(0, -1);
         }
         if (history.length > 0) {
-            openPage(history[history.length - 1], true);
+            const steps = history[history.length - 1];
+            openPage(steps[steps.length - 1], true, steps);
         }
     }
 
@@ -335,7 +369,7 @@ UI.AppWindow {
         // --page), Back climbs the way the page title reads, one level at a
         // time, and ends on Home.
         if (currentId !== "home") {
-            history = ["home"].concat(Pages.trail(currentId).slice(0, -1));
+            history = [["home"]].concat(trail.slice(0, -1).map((id, i) => trail.slice(0, i + 1)));
         }
     }
 
@@ -344,6 +378,7 @@ UI.AppWindow {
             close.accepted = false;
             pendingId = "";
             pendingBack = false;
+            pendingTrail = null;
             unsavedDialog.open();
         }
     }
@@ -521,7 +556,7 @@ UI.AppWindow {
                     visible: Pages.exists(modelData)
                     iconName: Pages.page(modelData).icon
                     text: Pages.page(modelData).title
-                    current: Pages.category(window.currentId) === modelData
+                    current: (window.trail[0] || "") === modelData
                     badge: modelData === "update" && WhatsNew.unseen
                     onClicked: window.openPage(modelData)
                 }
@@ -722,7 +757,7 @@ UI.AppWindow {
             Repeater {
                 id: crumbs
                 model: {
-                    const trail = Pages.trail(window.currentId).map(id => ({ id: id, title: Pages.page(id).title }));
+                    const trail = window.trail.map(id => ({ id: id, title: Pages.page(id).title }));
                     const extra = pageLoader.item && pageLoader.item.subTitles ? pageLoader.item.subTitles : [];
                     return trail.concat(extra.map(t => ({ id: "", title: t })));
                 }
@@ -747,7 +782,7 @@ UI.AppWindow {
                         focusPolicy: enabled ? Qt.StrongFocus : Qt.NoFocus
                         Accessible.role: crumb.last ? Accessible.Heading : Accessible.Link
                         Accessible.name: crumb.modelData.title
-                        onClicked: window.openPage(crumb.modelData.id)
+                        onClicked: window.openStep(crumb.index)
 
                         background: UI.FocusRing {
                             visible: crumbButton.visualFocus
@@ -849,7 +884,7 @@ UI.AppWindow {
         function leave() {
             close();
             if (window.pendingId.length > 0) {
-                window.openPage(window.pendingId, window.pendingBack);
+                window.openPage(window.pendingId, window.pendingBack, window.pendingTrail);
             } else {
                 window.close();
             }

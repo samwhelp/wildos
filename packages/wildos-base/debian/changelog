@@ -1,3 +1,11 @@
+wildos-base (0.1.52) trixie; urgency=medium
+
+  * The sign-in screen no longer waits for the network, as it had since
+    0.1.45: mounting Windows shares made it wait for a service for network
+    drives, which is on in every install and almost never used.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 12:22:59 +0000
+
 wildos-base (0.1.51) trixie; urgency=medium
 
   * A copy to a USB drive holds at most 64 MB of waiting writes.

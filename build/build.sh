@@ -2069,6 +2069,51 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
+# The file search indexer with the patch from build/patches/baloo: every
+# file's name can be found before the contents of any are read.
+(
+    cd "$WORK"
+    version=$(apt-cache policy baloo6 | sed -n 's/^  Candidate: //p')
+    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
+        apt-get update -qq
+        version=$(apt-cache policy baloo6 | sed -n 's/^  Candidate: //p')
+    fi
+    stamp=$(cat "$SRC"/build/patches/baloo/*.patch | sha256sum | cut -c1-12)
+    cached="$REBUILDS/baloo/$version$(wildos_suffix baloo)-$stamp"
+    if [ ! -d "$cached" ]; then
+        log "Building patched baloo $version"
+        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
+        apt-get update -qq
+        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "kf6-baloo=$version" >/dev/null
+        rm -rf baloo-src && mkdir baloo-src && cd baloo-src
+        apt-get source -qq "kf6-baloo=$version" >/dev/null
+        cd kf6-baloo-*/
+        mkdir -p debian/patches
+        for patch in "$SRC"/build/patches/baloo/*.patch; do
+            # dpkg-source leaves out a patch that no longer fits Debian's
+            # source without a word; this stops the build instead.
+            patch -p1 --dry-run --quiet < "$patch"
+            cp "$patch" debian/patches/
+            basename "$patch" >> debian/patches/series
+        done
+        {
+            printf 'kf6-baloo (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix baloo)" "$SUITE"
+            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/baloo" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            cat debian/changelog
+        } > debian/changelog.new
+        mv debian/changelog.new debian/changelog
+        DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
+        fill="$cached.part.$BASHPID"
+        rm -rf "$fill" && mkdir -p "$fill"
+        cp ../*+wildos[0-9]*_*.deb "$fill/"
+        rm -f "$fill"/*dbgsym*
+        cd "$WORK" && rm -rf baloo-src
+        # Another build may have made the same one meanwhile; either copy is good.
+        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
+    fi
+    cp "$cached"/*.deb "$WORK/repo/"
+)
 # The desktop portal with the patch from build/patches/xdg-desktop-portal:
 # a Store app's question for the location waits for the person's answer
 # instead of giving up after 25 seconds, which left Maps without a location

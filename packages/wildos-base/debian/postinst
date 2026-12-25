@@ -261,6 +261,19 @@ if [ "$1" = "configure" ] && [ -f /etc/fwupd/fwupd.conf ] &&
     sed -i '/^\[fwupd\]/a IdleInhibitStartupThreshold=0' /etc/fwupd/fwupd.conf
 fi
 
+# nvme-cli, which Kicksecure's packages bring in, connects to NVMe drives over
+# a network at start-up. It waits for the network and the sign-in screen waits
+# for it, even with no such drives set up. Switched off once, and only where
+# nothing is set up, so switching it on again lasts.
+if [ "$1" = "configure" ] && [ ! -e /var/lib/wildos/nvmf-autoconnect-checked ]; then
+    if [ ! -e /etc/nvme/config.json ] &&
+        ! grep -qsE '^[[:space:]]*[^#[:space:]]' /etc/nvme/discovery.conf; then
+        systemctl disable nvmf-autoconnect.service >/dev/null 2>&1 || true
+    fi
+    mkdir -p /var/lib/wildos
+    : > /var/lib/wildos/nvmf-autoconnect-checked
+fi
+
 #DEBHELPER#
 
 # wildos-memory-mode.service moved from multi-user.target to graphical.target

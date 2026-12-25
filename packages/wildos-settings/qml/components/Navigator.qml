@@ -17,7 +17,7 @@ QtObject {
 
     function open(id) {
         if (window) {
-            window.openPage(id);
+            window.openFromPage(id);
         }
     }
 

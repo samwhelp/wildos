@@ -1,0 +1,49 @@
+Description: Names of files are indexed before the contents of any
+ The first scan is not taken up again when a restart or sign-out cuts it
+ short. The files it had not reached were left for a check that ran only
+ after the contents of everything found so far had been read, which can take
+ hours and stops on battery, and until then search could not find them by
+ name.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: no
+
+--- a/src/file/fileindexscheduler.cpp
++++ b/src/file/fileindexscheduler.cpp
+@@ -135,6 +135,19 @@
+         return;
+     }
+ 
++    // Before the contents, which can take hours, and on battery as well: a
++    // file whose name is not in the index yet cannot be found at all.
++    if (m_checkUnindexedFiles && !m_inStartup) {
++        auto runnable = new UnindexedFileIndexer(m_db, m_config);
++        connect(runnable, &UnindexedFileIndexer::done, this, &FileIndexScheduler::runnerFinished);
++
++        m_threadPool.start(runnable);
++        m_checkUnindexedFiles = false;
++        m_indexerState = UnindexedFileCheck;
++        Q_EMIT stateChanged(m_indexerState);
++        return;
++    }
++
+     // No housekeeping, no content indexing
+     if (m_powerMonitor.isOnBattery()) {
+         if (m_indexerState != LowPowerIdle) {
+@@ -172,17 +185,6 @@
+         Q_EMIT stateChanged(m_indexerState);
+         return;
+     }
+-
+-    if (m_checkUnindexedFiles) {
+-        auto runnable = new UnindexedFileIndexer(m_db, m_config);
+-        connect(runnable, &UnindexedFileIndexer::done, this, &FileIndexScheduler::runnerFinished);
+-
+-        m_threadPool.start(runnable);
+-        m_checkUnindexedFiles = false;
+-        m_indexerState = UnindexedFileCheck;
+-        Q_EMIT stateChanged(m_indexerState);
+-        return;
+-    }
+ 
+     if (m_indexerState != Idle) {
+         m_indexerState = Idle;
