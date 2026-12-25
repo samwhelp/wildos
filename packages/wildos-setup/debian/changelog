@@ -1,3 +1,10 @@
+wildos-setup (0.1.17) trixie; urgency=medium
+
+  * Picking a language in first setup no longer fails on slower PCs, which
+    left them in UK English (#546).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 11:12:26 +0000
+
 wildos-setup (0.1.16) trixie; urgency=medium
 
   * First setup that closes straight after it opens tries once more without

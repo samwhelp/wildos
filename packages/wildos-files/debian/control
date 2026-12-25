@@ -64,7 +64,7 @@ Depends:
  qpdf,
  rclone,
  udisks2,
- wildos-ui (>= 0.1.85),
+ wildos-ui (>= 0.1.95),
 Recommends:
 # Rewind: versions kept on this PC and put back through its helper
 # (wildos-recovery), and versions on the backup drive (wildos-backup).

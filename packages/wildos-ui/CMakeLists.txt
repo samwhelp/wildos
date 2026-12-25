@@ -87,6 +87,9 @@ install(FILES
 file(GLOB QML_SCRIPTS ${CMAKE_CURRENT_SOURCE_DIR}/qml/*.js)
 install(FILES ${QML_SCRIPTS} DESTINATION ${WILDOS_UI_QML_DIR})
 install(FILES gallery/Gallery.qml DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-ui)
+# What Windows programs' signatures are checked with in App Bridge, Files and
+# wildos-run (tools/update-signing-roots.py).
+install(FILES data/signing-roots.pem data/timestamp-roots.pem DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-ui)
 
 # The same translations for scripts and services (wildos-text), and for the
 # start-up screen, whose words are pictures (boot-words).

@@ -1,3 +1,9 @@
+wildos-files (0.1.88) trixie; urgency=medium
+
+  * Properties > Digital Signatures recognises signed Windows programs.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 11:20:21 +0000
+
 wildos-files (0.1.87) trixie; urgency=medium
 
   * Latvian: amounts use the right form of the word, as in "2 minutes ago".

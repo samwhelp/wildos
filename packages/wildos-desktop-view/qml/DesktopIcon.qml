@@ -31,7 +31,7 @@ Item {
     required property var view
 
     readonly property bool current: view.model.currentIndex === index
-    readonly property bool renaming: view.renameRow === index
+    readonly property bool renaming: index >= 0 && view.renameRow === index
     readonly property bool dragHover: drops.containsDrag && drops.accepting
     readonly property color accentText: UI.Style.accentText
 

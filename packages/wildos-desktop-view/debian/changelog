@@ -1,3 +1,9 @@
+wildos-desktop-view (0.1.44) trixie; urgency=medium
+
+  * No hidden rename box opens on an icon while the desktop reloads.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 11:20:47 +0000
+
 wildos-desktop-view (0.1.43) trixie; urgency=medium
 
   * Latvian: amounts use the right form of the word, as in "2 minutes ago".

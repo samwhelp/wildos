@@ -34,7 +34,7 @@ allowed() {
     case "$1" in
         fingerprint_hours) echo "0 4 8 12 24 48 72" ;;
         restart_locked_hours) echo "0 4 8 12 18 24 48" ;;
-        dns_provider) echo "quad9 mullvad cloudflare" ;;
+        dns_provider) echo "quad9 cloudflare" ;;
         *) echo "on off" ;;
     esac
 }

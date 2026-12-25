@@ -130,7 +130,7 @@ private:
     void setProgress(int percent, const QString &text);
     void readDecision();
     void readCatalogue();
-    void checkSignature();
+    void checkSignature(bool revocation = true);
 
     static QString s_path;
 

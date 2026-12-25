@@ -275,8 +275,44 @@ void ScreenSaverEffect::tryStart()
         m_retry.start();
         return;
     }
-    m_retry.stop();
-    start();
+    if (KWin::effects->isScreenLocked()) {
+        m_retry.stop();
+        start();
+        return;
+    }
+    askApps();
+}
+
+// KWin's idle timer only knows of the apps that hold the screen through
+// Wayland. Videos, Keep awake and many others ask over D-Bus instead, which
+// ends up with PowerDevil, so a video in a window was covered (D362).
+void ScreenSaverEffect::askApps()
+{
+    if (m_asking) {
+        return;
+    }
+    m_asking = true;
+    constexpr uint changeScreenSettings = 4;
+    QDBusMessage ask = QDBusMessage::createMethodCall(QStringLiteral("org.kde.Solid.PowerManagement.PolicyAgent"),
+                                                      QStringLiteral("/org/kde/Solid/PowerManagement/PolicyAgent"),
+                                                      QStringLiteral("org.kde.Solid.PowerManagement.PolicyAgent"), QStringLiteral("HasInhibition"));
+    ask << changeScreenSettings;
+    auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::sessionBus().asyncCall(ask, 3000), this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *watcher) {
+        watcher->deleteLater();
+        m_asking = false;
+        const QDBusPendingReply<bool> reply = *watcher;
+        // Someone came back, or the screen locked, while it was asked.
+        if (!m_idleNow || isRunning() || !m_enabled) {
+            return;
+        }
+        if (blocked() || (reply.isValid() && reply.value())) {
+            m_retry.start();
+            return;
+        }
+        m_retry.stop();
+        start();
+    });
 }
 
 void ScreenSaverEffect::start(bool grace)

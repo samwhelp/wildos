@@ -1043,8 +1043,8 @@ Forwarded: no
 +/** @brief Whether @p device holds an earlier Wild OS install
 + *
 + * os-prober never reports one: its root is encrypted, and even without
-+ * encryption the system sits in a Btrfs subvolume os-prober does not look
-+ * in. The partitions keep the names partition.conf gives them.
++ * encryption it is in a Btrfs subvolume. The partitions keep the names from
++ * partition.conf, so @p device must be the disk as it was, not as planned.
 + */
 +static bool
 +hasWildOsInstall( Device* device )
@@ -1152,7 +1152,7 @@ Forwarded: no
 +    const QString other = otherSystemName();
 +    const bool keepPossible = m_alongsideButton && !m_alongsideButton->isHidden();
 +
-+    if ( m_osproberEntriesCount <= 0 && hasWildOsInstall( selectedDevice() ) )
++    if ( m_osproberEntriesCount <= 0 && hasWildOsInstall( selectedDevice() ? m_core->immutableDeviceCopy( selectedDevice() ) : nullptr ) )
 +    {
 +        m_messageLabel->setText( tr( "%1 is already installed on this disk. Installing it again replaces it, "
 +                                     "and everything else on the disk." )

@@ -428,7 +428,6 @@ PageScroll {
                                     { value: "automatic", text: qsTr("Automatic") },
                                     { value: "quad9", text: qsTr("Quad9 encrypted") },
                                     { value: "cloudflare", text: qsTr("Cloudflare encrypted") },
-                                    { value: "mullvad", text: qsTr("Mullvad encrypted") },
                                     { value: "custom", text: qsTr("Custom") }
                                 ]
                                 currentIndex: model.findIndex(o => o.value === page.dnsShown)

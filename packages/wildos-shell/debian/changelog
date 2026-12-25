@@ -1,3 +1,10 @@
+wildos-shell (0.1.126) trixie; urgency=medium
+
+  * The screen saver stays away while an app keeps the screen on, such as
+    a video playing in a window, or Keep awake.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 11:12:26 +0000
+
 wildos-shell (0.1.125) trixie; urgency=medium
 
   * The taskbar can show Search beside Start, as an icon or a box.

@@ -35,6 +35,10 @@ import xml.etree.ElementTree as ET
 DB_DIR = os.environ.get("WILDOS_COMPAT_DIR", "/usr/share/wildos/compat")
 ENGINES = ("windows-mode", "native", "unsupported")
 
+# The roots Windows trusts for signing programs, from wildos-ui.
+SIGNING_ROOTS = "/usr/share/wildos-ui/signing-roots.pem"
+TIMESTAMP_ROOTS = "/usr/share/wildos-ui/timestamp-roots.pem"
+
 
 def load_db(directory=None):
     entries = []
@@ -141,10 +145,14 @@ def signer(path):
     if not tool:
         return None
     args = [tool, "verify", "-in", path]
-    if os.path.exists("/etc/ssl/certs/ca-certificates.crt"):
-        args += ["-CAfile", "/etc/ssl/certs/ca-certificates.crt"]
+    if os.path.exists(SIGNING_ROOTS):
+        args += ["-CAfile", SIGNING_ROOTS, "-TSA-CAfile", TIMESTAMP_ROOTS]
     try:
         p = subprocess.run(args, capture_output=True, text=True, timeout=20)
+        # Offline, or with a revocation list that can't be read, Windows goes
+        # by the signature itself unless it is known to be revoked.
+        if p.returncode != 0 and "certificate revoked" not in p.stdout:
+            p = subprocess.run(args + ["-ignore-crl"], capture_output=True, text=True, timeout=20)
     except (OSError, subprocess.TimeoutExpired):
         return None
     if p.returncode != 0 or "Signature verification: ok" not in p.stdout:

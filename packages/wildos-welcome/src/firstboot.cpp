@@ -315,8 +315,9 @@ void FirstBoot::applyRegion()
     }
     QDBusMessage call = setupCall(QStringLiteral("SetLocale"));
     call << m_language << m_formats;
-    // Making a locale the computer did not have takes a few seconds.
-    auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(call, 120000), this);
+    // Making a locale the computer did not have takes a few seconds, more on
+    // an old one; the service gives up first (240 s) and says why.
+    auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(call, 270000), this);
     connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher] {
         watcher->deleteLater();
         const QDBusPendingReply<bool> reply = *watcher;

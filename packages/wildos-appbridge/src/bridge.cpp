@@ -297,18 +297,25 @@ void Bridge::readCatalogue()
     }
 }
 
-void Bridge::checkSignature()
+void Bridge::checkSignature(bool revocation)
 {
     if (!m_info.signedFile || QStandardPaths::findExecutable(QStringLiteral("osslsigncode")).isEmpty()) {
         m_publisherState = QStringLiteral("unknown");
         return;
     }
-    // Only a signature that checks out against the trusted certificate
-    // authorities counts; a signature alone says nothing about who made it.
+    // Only a signature that checks out against the roots Windows trusts for
+    // signing programs counts; a signature alone says nothing about who made
+    // it. ca-certificates is for websites and leaves most of those roots out.
     auto process = new QProcess(this);
-    connect(process, &QProcess::finished, this, [this, process](int exitCode) {
+    connect(process, &QProcess::finished, this, [this, process, revocation](int exitCode) {
         process->deleteLater();
         const QString output = QString::fromUtf8(process->readAllStandardOutput());
+        // Offline, or with a revocation list that can't be read, Windows goes
+        // by the signature itself unless it is known to be revoked.
+        if (revocation && exitCode != 0 && !output.contains(QLatin1String("certificate revoked"))) {
+            checkSignature(false);
+            return;
+        }
         m_publisherState = QStringLiteral("unknown");
         if (exitCode == 0 && output.contains(QLatin1String("Signature verification: ok"))) {
             const int signer = output.indexOf(QLatin1String("Signer's certificate:"));
@@ -323,8 +330,10 @@ void Bridge::checkSignature()
         Q_EMIT publisherChanged();
     });
     QStringList args = {QStringLiteral("verify"), QStringLiteral("-in"), m_path};
-    if (QFileInfo::exists(QStringLiteral("/etc/ssl/certs/ca-certificates.crt"))) {
-        args << QStringLiteral("-CAfile") << QStringLiteral("/etc/ssl/certs/ca-certificates.crt");
+    args << QStringLiteral("-CAfile") << QStringLiteral("/usr/share/wildos-ui/signing-roots.pem");
+    args << QStringLiteral("-TSA-CAfile") << QStringLiteral("/usr/share/wildos-ui/timestamp-roots.pem");
+    if (!revocation) {
+        args << QStringLiteral("-ignore-crl");
     }
     process->start(QStringLiteral("osslsigncode"), args);
     QTimer::singleShot(15000, process, [process] {

@@ -208,6 +208,11 @@ if(WILDOS_SETTINGS_TESTS)
     target_include_directories(wallpaperpair-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(wallpaperpair-test PRIVATE Qt6::Core Qt6::Gui Qt6::Qml Qt6::Test KF6::ConfigCore)
     add_test(NAME wallpaperpair COMMAND wallpaperpair-test)
+
+    qt_add_executable(netshared-test tests/netshared_test.cpp)
+    target_include_directories(netshared-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(netshared-test PRIVATE Qt6::Core Qt6::DBus Qt6::Network Qt6::Test)
+    add_test(NAME netshared COMMAND netshared-test)
 endif()
 
 install(TARGETS wildos-settings RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})

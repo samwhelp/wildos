@@ -1003,8 +1003,13 @@ Rectangle {
                     acceptedButtons: Qt.RightButton
                     enabled: details.mail.fromAddress.indexOf("@") > 0
                     onTapped: eventPoint => {
-                        // The name and picture, not the space beside them.
-                        if (eventPoint.position.x <= fromLabel.mapToItem(senderRow, 0, 0).x + Math.max(fromLabel.implicitWidth, 60)) {
+                        // The name and picture, not the space beside them or
+                        // the people it was sent to underneath.
+                        const name = fromLabel.mapToItem(senderRow, 0, 0);
+                        const at = eventPoint.position;
+                        const onPicture = at.x < name.x;
+                        const onName = at.x <= name.x + Math.max(fromLabel.implicitWidth, 60) && at.y <= name.y + fromLabel.height;
+                        if (onPicture || onName) {
                             senderMenu.popup(senderRow, eventPoint.position.x, eventPoint.position.y);
                         }
                     }

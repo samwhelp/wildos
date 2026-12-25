@@ -498,7 +498,6 @@ PageScroll {
                         Accessible.name: qsTr("Encrypted DNS provider")
                         model: [
                             { value: "quad9", text: "Quad9" },
-                            { value: "mullvad", text: "Mullvad" },
                             { value: "cloudflare", text: "Cloudflare" }
                         ]
                         currentIndex: Math.max(0, model.findIndex(o => o.value === page.values.dns_provider))

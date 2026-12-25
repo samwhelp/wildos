@@ -101,6 +101,7 @@ private:
     void watchLockedIdle();
     void becameIdle();
     void tryStart();
+    void askApps();
     // grace: input in the first moment doesn't stop it (the click on
     // Preview, the hand leaving the keyboard after Win+L).
     void start(bool grace = false);
@@ -123,6 +124,8 @@ private:
     // Starts as soon as the screen locks.
     bool m_onLock = false;
     bool m_idleNow = false;
+    // Waiting for PowerDevil to say whether an app holds the screen.
+    bool m_asking = false;
     // While idle but kept from starting (a full screen game), it looks
     // again now and then.
     QTimer m_retry;

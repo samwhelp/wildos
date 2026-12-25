@@ -1,3 +1,11 @@
+wildos-settings (0.1.330) trixie; urgency=medium
+
+  * Mullvad is no longer offered for encrypted DNS, as it closed on 2
+    November. Networks still using it move to Quad9 (#538).
+  * Changing the language is quicker.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 11:12:26 +0000
+
 wildos-settings (0.1.329) trixie; urgency=medium
 
   * Opens sooner: no longer waits for Windows mode to answer, or sets up

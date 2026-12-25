@@ -49,7 +49,7 @@ struct Result {
     QString error;
 };
 
-Result run(const QString &program, const QStringList &arguments, const QByteArray &input = {})
+Result run(const QString &program, const QStringList &arguments, const QByteArray &input = {}, int timeoutMs = 60000)
 {
     QProcess process;
     QProcessEnvironment env;
@@ -62,7 +62,7 @@ Result run(const QString &program, const QStringList &arguments, const QByteArra
     }
     process.write(input);
     process.closeWriteChannel();
-    if (!process.waitForFinished(60000)) {
+    if (!process.waitForFinished(timeoutMs)) {
         process.kill();
         process.waitForFinished();
         return {-1, program + QStringLiteral(" took too long")};
@@ -752,7 +752,10 @@ bool SetupService::SetLocale(const QString &language, const QString &formats)
     if (!writeAtomically(QStringLiteral("/etc/locale.gen"), lines.join(QLatin1Char('\n')).toUtf8() + '\n', 0644)) {
         return refuse(QStringLiteral("Failed"), QStringLiteral("The language could not be saved."));
     }
-    const Result made = run(QStringLiteral("locale-gen"), {});
+    // Only the ones missing: the image comes with every language it offers,
+    // and making them all again took an old PC past the time limit, which
+    // left it in UK English whatever was picked (#546).
+    const Result made = run(QStringLiteral("locale-gen"), {QStringLiteral("--keep-existing")}, {}, 240000);
     if (made.code != 0) {
         qWarning("locale-gen failed: %s", qPrintable(made.error));
         return refuse(QStringLiteral("Failed"), QStringLiteral("Wild OS could not prepare that language."));

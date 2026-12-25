@@ -12,7 +12,10 @@
 
 namespace
 {
-const QString caFile = QStringLiteral("/etc/ssl/certs/ca-certificates.crt");
+// The roots Windows trusts for signing programs, from wildos-ui.
+// ca-certificates is for websites and leaves most of them out.
+const QString caFile = QStringLiteral("/usr/share/wildos-ui/signing-roots.pem");
+const QString timeFile = QStringLiteral("/usr/share/wildos-ui/timestamp-roots.pem");
 
 // The CN of a subject line such as "/C=US/O=Valve/CN=Valve", with the
 // escaping osslsigncode puts before punctuation ("Notepad\+\+") taken out.
@@ -82,7 +85,7 @@ void Signatures::setUrl(const QUrl &url)
     });
     QStringList args{QStringLiteral("verify"), QStringLiteral("-ignore-crl")};
     if (QFileInfo::exists(caFile)) {
-        args << QStringLiteral("-CAfile") << caFile;
+        args << QStringLiteral("-CAfile") << caFile << QStringLiteral("-TSA-CAfile") << timeFile;
     }
     args << QStringLiteral("-in") << url.toLocalFile();
     process->start(tool, args);

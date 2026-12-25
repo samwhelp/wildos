@@ -237,6 +237,15 @@ PlasmoidItem {
         }
     }
 
+    // The last drive was ejected or pulled out: nothing is left to list, and
+    // an open popup would shrink to an empty strip (#553).
+    readonly property int driveCount: mountedDrives.count
+    onDriveCountChanged: {
+        if (driveCount === 0 && mode === "usb") {
+            expanded = false;
+        }
+    }
+
     // An app's menu is open over the overflow popup: the popup stays until
     // the menu has done its work, then closes.
     property bool menuOpen: false

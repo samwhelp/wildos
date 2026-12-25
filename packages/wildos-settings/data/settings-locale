@@ -26,4 +26,4 @@ for locale in "$@"; do
     fi
 done
 
-locale-gen >/dev/null || { echo "The language could not be set up." >&2; exit 1; }
+locale-gen --keep-existing >/dev/null || { echo "The language could not be set up." >&2; exit 1; }

@@ -412,6 +412,7 @@ private Q_SLOTS:
         readActive();
         const auto all = readAll();
         stampAddresses(all);
+        retireMullvad(all);
         stampDefaults(all);
         advancedDns(all);
         killSwitch(all);
@@ -520,6 +521,39 @@ private:
             lines.sort();
             writeFile(addressedFile, lines.join(QLatin1Char('\n')) + QLatin1Char('\n'));
         }
+    }
+
+    // Networks still on Mullvad's closed DNS servers move to Quad9, as
+    // strict or as easy-going as they were. Each is looked at once per run.
+    void retireMullvad(const QHash<QString, QPair<QString, QString>> &all)
+    {
+        for (auto it = all.cbegin(); it != all.cend(); ++it) {
+            const QString &uuid = it.key();
+            const QString &type = it.value().first;
+            if ((type != wifiType && type != wiredType) || m_mullvadChecked.contains(uuid) || (connectionFlags(it.value().second) & externalFlag)) {
+                continue;
+            }
+            const NetShared::Profile p = NetShared::profile(it.value().second);
+            if (p.isEmpty()) {
+                continue;
+            }
+            m_mullvadChecked.insert(uuid);
+            if (!NetShared::onlyMullvadDns(NetShared::profileDnsAddresses(p))) {
+                continue;
+            }
+            const QVariantMap ipv4 = p.value(QStringLiteral("ipv4"));
+            const int tls = p.value(QStringLiteral("connection")).value(QStringLiteral("dns-over-tls"), -1).toInt();
+            const bool asDefault = tls == 1 && !ipv4.value(QStringLiteral("ignore-auto-dns")).toBool();
+            bool ok = false;
+            nmcli(QStringList{QStringLiteral("connection"), QStringLiteral("modify"), uuid}
+                      + NetShared::dnsModifyArgs(QStringLiteral("quad9"), {}, NetShared::ipv4TakesDns(ipv4.value(QStringLiteral("method")).toString()),
+                                                 NetShared::ipv6TakesDns(p.value(QStringLiteral("ipv6")).value(QStringLiteral("method")).toString()), asDefault),
+                  &ok);
+            if (ok) {
+                m_reapply.insert(uuid);
+            }
+        }
+        reapplyJoined();
     }
 
     void stampDefaults(const QHash<QString, QPair<QString, QString>> &all)
@@ -978,6 +1012,7 @@ private:
     QFileSystemWatcher m_files;
     QList<Active> m_active;
     QHash<QString, QString> m_pathToUuid;
+    QSet<QString> m_mullvadChecked;
     QSet<QString> m_defaulted;
     QSet<QString> m_addressed;
     QString m_addressMode = QStringLiteral("one");

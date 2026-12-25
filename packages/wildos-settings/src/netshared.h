@@ -14,6 +14,8 @@
 #include <QVariantMap>
 #include <QtEndian>
 
+#include <algorithm>
+
 namespace NetShared
 {
 
@@ -37,7 +39,6 @@ inline constexpr DnsProvider dnsProviders[] = {
     {"quad9", "9.9.9.9#dns.quad9.net,149.112.112.112#dns.quad9.net", "2620:fe::fe#dns.quad9.net,2620:fe::9#dns.quad9.net"},
     {"cloudflare", "1.1.1.1#cloudflare-dns.com,1.0.0.1#cloudflare-dns.com",
      "2606:4700:4700::1111#cloudflare-dns.com,2606:4700:4700::1001#cloudflare-dns.com"},
-    {"mullvad", "194.242.2.2#dns.mullvad.net", "2a07:e340::2#dns.mullvad.net"},
 };
 
 inline const DnsProvider *provider(const QString &id)
@@ -75,6 +76,17 @@ inline QString dnsChoice(const QStringList &servers, bool ignoreAuto)
         }
     }
     return QStringLiteral("custom");
+}
+
+// Mullvad switched its public DNS servers off on 2 November 2026 and sent
+// people to Quad9 (#538). True for a network that uses nothing else, which
+// can't look up any name.
+inline bool onlyMullvadDns(const QStringList &servers)
+{
+    return !servers.isEmpty() && std::all_of(servers.cbegin(), servers.cend(), [](const QString &s) {
+        const QString address = serverAddress(s);
+        return address.startsWith(QLatin1String("194.242.2.")) || address.startsWith(QLatin1String("2a07:e340::"));
+    });
 }
 
 // The "nmcli connection modify" arguments for a choice. A family whose

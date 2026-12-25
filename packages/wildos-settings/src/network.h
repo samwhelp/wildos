@@ -90,7 +90,7 @@ public:
     // The name an OpenVPN connection signs in with; .ovpn files never hold it.
     Q_INVOKABLE void setVpnUser(const QString &uuid, const QString &user);
 
-    // choice: automatic, quad9, cloudflare, mullvad or custom (servers
+    // choice: automatic, quad9, cloudflare or custom (servers
     // separated by commas or spaces, each optionally "address#tls-name").
     Q_INVOKABLE void setDns(const QString &choice, const QString &custom = QString());
     Q_INVOKABLE QString checkCustomDns(const QString &custom) const;

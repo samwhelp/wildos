@@ -329,7 +329,8 @@ FocusScope {
                     Loader {
                         anchors.verticalCenter: parent.verticalCenter
                         width: parent.width
-                        active: list.renameRow === row.index
+                        // A row on its way out has index -1, which is also "none".
+                        active: row.index >= 0 && list.renameRow === row.index
                         sourceComponent: UI.TextField {
                             id: renameField
                             height: 28
@@ -538,7 +539,7 @@ FocusScope {
 
                 Loader {
                     width: parent.width
-                    active: list.renameRow === tile.index
+                    active: tile.index >= 0 && list.renameRow === tile.index
                     visible: active
                     sourceComponent: UI.TextField {
                         height: 28
