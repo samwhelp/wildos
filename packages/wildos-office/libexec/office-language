@@ -5,6 +5,8 @@
 # language, so without this the ribbon is translated and everything behind it
 # (dialogs, menus, style and function names) stays in English.
 #
+# Also gets LibreOffice's Java support once Java is installed.
+#
 # Runs as root from wildos-office-language.service: shortly after start-up,
 # every quarter of an hour, when the system's language changes, and when
 # someone's own changes or they open Write, Tables or Slides without their
@@ -166,6 +168,26 @@ language() {
     fi
 }
 
+# Extensions written in Java (Zotero's, say) need LibreOffice's own Java
+# support as well as Java. Without it they half install: the menu shows and
+# its buttons do nothing. Only for people who have Java, which is what makes
+# it useful.
+java_bridge() {
+    [ ! -e "$STATE/java" ] || return 0
+    for jvm in "${WILDOS_JVM:-/usr/lib/jvm}"/*/lib/server/libjvm.so; do
+        [ -e "$jvm" ] || continue
+        log "java: libreoffice-java-common"
+        export WILDOS_RESTORE_LABEL="Before adding Java support to Write, Tables and Slides"
+        if get libreoffice-java-common; then
+            : > "$STATE/java"
+            log "java: done"
+        else
+            log "java: not downloaded, trying again later"
+        fi
+        return 0
+    done
+}
+
 # Not in the live session from the USB stick: nothing installed there is
 # kept.
 awk '$2 == "/" { root = $3 " " $4 } END { exit !(root ~ /^(btrfs|ext4|xfs) rw(,|$)/) }' "${WILDOS_MOUNTS:-/proc/self/mounts}" || exit 0
@@ -179,4 +201,5 @@ for code in $(languages); do
     case $code in '' | *[!A-Za-z_]*) continue ;; esac
     language "$code"
 done
+java_bridge
 exit 0

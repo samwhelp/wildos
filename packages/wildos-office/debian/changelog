@@ -1,3 +1,12 @@
+wildos-office (0.1.28) trixie; urgency=medium
+
+  * File > Extensions in Write, Tables and Slides adds and removes extensions.
+    LibreOffice has it in the Tools menu, which the ribbon replaces.
+  * With Java installed, the part that lets extensions use it is installed by
+    itself. Zotero's menu showed without it, but its buttons did nothing.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 17:00:00 +0000
+
 wildos-office (0.1.27) trixie; urgency=medium
 
   * View > Navigator in Write opens attached to the left of the document, as

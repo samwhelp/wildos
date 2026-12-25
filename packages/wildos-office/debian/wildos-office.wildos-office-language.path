@@ -8,6 +8,8 @@ ConditionPathExists=!/run/initramfs/live
 
 [Path]
 PathChanged=/etc/default/locale
+# Java arriving, for extensions that need it.
+PathChanged=/usr/lib/jvm
 
 [Install]
 WantedBy=paths.target

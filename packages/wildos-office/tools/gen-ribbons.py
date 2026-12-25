@@ -42,6 +42,8 @@ POPUPMENU = os.path.join(HERE, "..", "lo", "popupmenu")
 FIND = "vnd.sun.star.findbar:FocusToFindbar"
 # File > Close: closes the window and brings back the app's start screen
 # where LibreOffice would show its Start Center (WildOSOffice.Window).
+# LibreOffice's own menu bar has this under Tools, which the ribbon replaces.
+EXTENSIONS = "service:com.sun.star.deployment.ui.PackageManagerDialog"
 CLOSE = "vnd.sun.star.script:WildOSOffice.Window.CloseDocument?language=Basic&location=application"
 # The gettext domain the ribbons' own words are looked up in.
 DOMAIN = "wildosoffice"
@@ -125,7 +127,7 @@ FILE_MENU = {
         ".uno:ExportToPDF", ".uno:ExportTo", ".uno:SendMailDocAsPDF", "-",
         ".uno:PrintPreview", ".uno:Print", "-",
         ".uno:SetDocumentProperties", ".uno:Signature", "-",
-        ".uno:OptionsTreeDialog", ".uno:HelpIndex", ".uno:About", "-",
+        ".uno:OptionsTreeDialog", EXTENSIONS, ".uno:HelpIndex", ".uno:About", "-",
         CLOSE,
     ],
     "scalc": [
@@ -134,7 +136,7 @@ FILE_MENU = {
         ".uno:ExportToPDF", ".uno:ExportTo", ".uno:SendMailDocAsPDF", "-",
         ".uno:PrintPreview", ".uno:Print", ".uno:PrinterSetup", "-",
         ".uno:SetDocumentProperties", ".uno:Signature", "-",
-        ".uno:OptionsTreeDialog", ".uno:HelpIndex", ".uno:About", "-",
+        ".uno:OptionsTreeDialog", EXTENSIONS, ".uno:HelpIndex", ".uno:About", "-",
         CLOSE,
     ],
     "simpress": [
@@ -143,7 +145,7 @@ FILE_MENU = {
         ".uno:ExportToPDF", ".uno:ExportTo", ".uno:SendMailDocAsPDF", "-",
         ".uno:Print", ".uno:PrinterSetup", "-",
         ".uno:SetDocumentProperties", ".uno:Signature", "-",
-        ".uno:OptionsTreeDialog", ".uno:HelpIndex", ".uno:About", "-",
+        ".uno:OptionsTreeDialog", EXTENSIONS, ".uno:HelpIndex", ".uno:About", "-",
         CLOSE,
     ],
 }
