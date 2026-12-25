@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>그래픽</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>그래픽 %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Windows 모드</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>지금 사용 중인 항목이 없습니다.</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>이 카드 사용 중</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>드라이버가 앱별 사용률을 알려 주지 않으므로 카드를 열어 둔 앱을 표시합니다.</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>그래픽 메모리: %1</translation>
         </message>
     </context>
     <context>

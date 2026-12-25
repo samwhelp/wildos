@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>Grafică</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>Grafică %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Mod Windows</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>Nimic nu o folosește acum.</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>folosește această placă</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>Driverul nu raportează cât de ocupată este fiecare aplicație, așa că acestea sunt aplicațiile care țin placa deschisă.</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>Memorie grafică: %1</translation>
         </message>
     </context>
     <context>

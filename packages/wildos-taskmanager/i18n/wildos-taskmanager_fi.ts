@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 Gt</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 Mt</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>Grafiikka</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>Grafiikka %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Windows-tila</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>Mikään ei käytä sitä juuri nyt.</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>käyttää tätä korttia</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>Ohjain ei kerro, kuinka kuormitettu kukin sovellus on, joten tässä ovat sovellukset, jotka pitävät korttia auki.</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>Grafiikkamuisti: %1</translation>
         </message>
     </context>
     <context>

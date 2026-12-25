@@ -30,6 +30,7 @@ qt_add_qml_module(wildos-taskmanager
     SOURCES
         src/processes.cpp src/processes.h
         src/systemstats.cpp src/systemstats.h
+        src/gpu.cpp src/gpu.h
         src/nvml.cpp src/nvml.h
         src/winmode.cpp src/winmode.h
         src/startupapps.cpp src/startupapps.h

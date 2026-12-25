@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>Grafika</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>Grafika %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Režim Windows</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>Momentálne to nič nevyužíva.</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>používa túto kartu</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>Ovládač neuvádza, ako veľmi je každá aplikácia vyťažená, takže toto sú aplikácie, ktoré majú kartu otvorenú.</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>Grafická pamäť: %1</translation>
         </message>
     </context>
     <context>

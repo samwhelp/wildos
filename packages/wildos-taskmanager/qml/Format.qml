@@ -20,6 +20,17 @@ QtObject {
         return qsTr("%1 MB").arg(Number(Math.round((bytes || 0) / 1048576)).toLocaleString(locale, "f", 0));
     }
 
+    // Graphics memory: whole megabytes below a gigabyte, one decimal in
+    // gigabytes above it, so a card's big allocations read as "15.1 GB"
+    // rather than fifteen million megabytes.
+    function vram(bytes) {
+        const gb = (bytes || 0) / 1073741824;
+        if (gb >= 1) {
+            return qsTr("%1 GB").arg(Number(gb).toLocaleString(locale, "f", 1));
+        }
+        return qsTr("%1 MB").arg(Number(Math.round((bytes || 0) / 1048576)).toLocaleString(locale, "f", 0));
+    }
+
     function disk(bytesPerSecond) {
         const mb = (bytesPerSecond || 0) / 1048576;
         return qsTr("%1 MB/s").arg(mb === 0 ? "0" : Number(Math.max(mb, 0.1)).toLocaleString(locale, "f", 1));

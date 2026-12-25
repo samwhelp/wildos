@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>Đồ họa</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>Đồ họa %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Chế độ Windows</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>Hiện không có gì đang dùng.</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>đang dùng card này</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>Trình điều khiển không cho biết mỗi ứng dụng bận đến mức nào, nên đây là các ứng dụng đang mở card.</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>Bộ nhớ đồ họa: %1</translation>
         </message>
     </context>
     <context>

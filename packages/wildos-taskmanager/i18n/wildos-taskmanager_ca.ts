@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>Gràfics</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>Gràfics %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Mode Windows</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>Ara mateix no ho utilitza res.</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>utilitza aquesta targeta</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>El controlador no indica l'activitat de cada aplicació, de manera que aquestes són les aplicacions que tenen la targeta oberta.</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>Memòria gràfica: %1</translation>
         </message>
     </context>
     <context>

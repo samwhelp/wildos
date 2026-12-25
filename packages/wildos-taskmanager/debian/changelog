@@ -1,3 +1,13 @@
+wildos-taskmanager (0.1.20) trixie; urgency=medium
+
+  * A PC with more than one graphics card shows each one on the Performance
+    page, with its own figures and the apps using it, including the graphics
+    memory each app holds. By scorpion81 (#527).
+  * An NVIDIA card beside an Intel or AMD one is shown too, with its own
+    apps.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 13:22:48 +0000
+
 wildos-taskmanager (0.1.19) trixie; urgency=medium
 
   * Translations for the newest strings in all 43 languages.

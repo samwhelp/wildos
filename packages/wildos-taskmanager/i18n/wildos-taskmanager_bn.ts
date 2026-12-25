@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>গ্রাফিক্স</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>গ্রাফিক্স %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Windows মোড</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>এখন কিছুই এটি ব্যবহার করছে না।</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>এই কার্ডটি ব্যবহার করছে</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>কোন অ্যাপ কতটা ব্যস্ত তা ড্রাইভার জানায় না, তাই যে অ্যাপগুলি কার্ডটি খোলা রেখেছে সেগুলি এখানে দেখানো হচ্ছে।</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>গ্রাফিক্স মেমরি: %1</translation>
         </message>
     </context>
     <context>

@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>Grafika</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>Grafika %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Način Windows</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>Trenutno ga nič ne uporablja.</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>uporablja to kartico</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>Gonilnik ne sporoča, kako zaposlena je posamezna aplikacija, zato so tukaj aplikacije, ki imajo kartico odprto.</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>Grafični pomnilnik: %1</translation>
         </message>
     </context>
     <context>

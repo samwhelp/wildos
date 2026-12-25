@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>Graafika</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>Graafika %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Windowsi režiim</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>Praegu ei kasuta seda miski.</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>kasutab seda kaarti</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>Draiver ei teata, kui hõivatud iga rakendus on, seega on siin rakendused, mis hoiavad kaarti avatuna.</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>Graafikamälu: %1</translation>
         </message>
     </context>
     <context>

@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>กราฟิก</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>กราฟิก %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>โหมด Windows</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>ขณะนี้ไม่มีสิ่งใดใช้อยู่</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>ใช้การ์ดนี้</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>ไดรเวอร์ไม่ได้รายงานว่าแต่ละแอปทำงานหนักเพียงใด รายการนี้จึงเป็นแอปที่เปิดใช้การ์ดอยู่</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>หน่วยความจำกราฟิก: %1</translation>
         </message>
     </context>
     <context>

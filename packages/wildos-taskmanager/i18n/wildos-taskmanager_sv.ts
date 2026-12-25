@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>Grafik</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>Grafik %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Windows-läge</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>Ingenting använder det just nu.</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>använder det här kortet</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>Drivrutinen anger inte hur upptagen varje app är, så det här är apparna som håller kortet öppet.</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>Grafikminne: %1</translation>
         </message>
     </context>
     <context>

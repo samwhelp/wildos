@@ -9,6 +9,7 @@
 
 #include <memory>
 
+#include "gpu.h"
 #include "nvml.h"
 
 namespace KSysGuard
@@ -175,19 +176,38 @@ private:
     QList<double> m_rxHistory;
     QList<double> m_txHistory;
 
-    // Graphics
-    bool m_hasGpu = false;
-    QString m_gpuName;
-    QString m_gpuDriver;
-    // Only for a card on NVIDIA's driver (see nvml.h).
+    // Graphics. A PC can hold more than one card, an integrated one beside
+    // a dedicated one, or two dedicated ones, and the DRM card numbers are
+    // not stable between start-ups, the order the kernel probes them in can
+    // change. Every card is therefore tracked and shown for itself, with its
+    // own name, figures and history, and none stands for the others.
+    struct Gpu {
+        QString card;   // the DRM device, "card0", "card1"
+        QString slot;   // the card's PCI slot, "0000:03:00.0", as fdinfo's drm-pdev names it
+        QString name;   // the model name, from udev then the card's sensor
+        QString driver; // amdgpu, nvidia, ...
+        QString sensor; // ksystemstats' prefix for this card, "gpu/gpu0", ...
+        // Shared, not unique: QList<Gpu> copies its elements when it grows,
+        // and a unique_ptr would delete the copy constructor. The reader is
+        // shared between the copies, which is fine, it only caches the hwmon
+        // path and reads stateless sysfs files.
+        std::shared_ptr<GpuReader> reader; // the card's own figures, read from sysfs
+        double usage = 0;
+        // Whether the driver says how busy the card is at all. radeon (AMD
+        // cards before 2012) gives neither a busy figure nor per-app times.
+        bool usageKnown = false;
+        // The busiest engine by the kernel's per-app times, for a card that
+        // gives no figure of its own.
+        bool enginesKnown = false;
+        double engines = 0;
+        QList<double> history;
+    };
+    QList<Gpu> m_gpus;
+    // Only for a card on NVIDIA's driver (see nvml.h), which reads the first
+    // NVIDIA card and stands in for that card's sensors.
     std::unique_ptr<Nvml> m_nvml;
     Nvml::Reading m_nvmlReading;
-    QString m_gpuCard;
-    double m_gpu = 0;
-    // Whether the driver says how busy the card is at all. radeon (AMD cards
-    // before 2012) gives neither a busy figure nor per-app times.
-    bool m_gpuUsageKnown = false;
-    QList<double> m_gpuHistory;
+    QString m_nvmlSensor;
     QHash<QString, QHash<QString, quint64>> m_gpuClients;
     int m_gpuTick = 0;
 

@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>Grafikler</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>Grafikler %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Windows modu</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>Şu an bunu kullanan yok.</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>bu kartı kullanıyor</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>Sürücü her uygulamanın ne kadar meşgul olduğunu bildirmiyor, bu yüzden bunlar kartı açık tutan uygulamalar.</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>Grafik belleği: %1</translation>
         </message>
     </context>
     <context>

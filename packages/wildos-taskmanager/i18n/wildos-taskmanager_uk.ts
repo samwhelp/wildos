@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 ГБ</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 МБ</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>Графіка</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>Графіка %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Режим Windows</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>Зараз цим ніхто не користується.</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>використовує цю карту</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>Драйвер не повідомляє, наскільки завантажена кожна програма, тому тут показано програми, які тримають карту відкритою.</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>Графічна пам'ять: %1</translation>
         </message>
     </context>
     <context>

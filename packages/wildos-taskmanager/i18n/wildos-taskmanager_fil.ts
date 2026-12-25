@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>Graphics</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>Graphics %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Windows mode</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>Walang gumagamit nito sa ngayon.</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>ginagamit ang card na ito</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>Hindi iniuulat ng driver kung gaano kaabala ang bawat app, kaya ito ang mga app na nakabukas ang card.</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>Memory ng graphics: %1</translation>
         </message>
     </context>
     <context>

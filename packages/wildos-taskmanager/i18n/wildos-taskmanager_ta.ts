@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>கிராபிக்ஸ்</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>கிராபிக்ஸ் %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Windows பயன்முறை</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>இப்போது எதுவும் இதைப் பயன்படுத்தவில்லை.</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>இந்த அட்டையைப் பயன்படுத்துகிறது</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>ஒவ்வொரு செயலியும் எவ்வளவு பரபரப்பாக உள்ளது என்பதை இயக்கி தெரிவிப்பதில்லை, எனவே அட்டையைத் திறந்து வைத்திருக்கும் செயலிகள் இவை.</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>கிராபிக்ஸ் நினைவகம்: %1</translation>
         </message>
     </context>
     <context>

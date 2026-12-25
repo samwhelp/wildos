@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>圖形</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>圖形 %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Windows 模式</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>目前沒有任何項目使用它。</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>正在使用此顯示卡</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>驅動程式不會回報每個應用程式的使用率，因此這裡列出的是正在佔用此顯示卡的應用程式。</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>圖形記憶體：%1</translation>
         </message>
     </context>
     <context>

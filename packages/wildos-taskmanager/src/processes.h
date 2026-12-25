@@ -117,8 +117,23 @@ public:
     const WinMode::Status &winModeStatus() const { return m_winStatus; }
 
     // Per-process graphics use, sampled by SystemStats from the kernel's
-    // DRM fdinfo; percent of the busiest engine.
-    void setGpuUsage(const QHash<qint64, double> &usage) { m_gpu = usage; }
+    // DRM fdinfo; percent of the busiest engine. Keyed by card ("gpu", "gpu1",
+    // ...), so each card's tile lists the apps using that card. A process that
+    // runs on two cards appears under each, with its use on that one.
+    void setGpuUsage(const QHash<QString, QHash<qint64, double>> &usage) { m_gpu = usage; }
+
+    // The processes that hold each card's DRM device open, whether or not the
+    // driver reports engine times for them. When a card is busy but no app
+    // reports engine time (the driver gives none for that workload), the card's
+    // list falls back to these holders, marked as holders rather than a share.
+    void setGpuHolders(const QHash<QString, QSet<qint64>> &holders) { m_gpuHolders = holders; }
+
+    // The graphics memory each process holds on each card, in bytes, read
+    // from the driver's fdinfo (drm-total-vram). Unlike engine times, the
+    // driver reports this for workloads submitted through compute as well,
+    // so every card's list can show what its apps hold. Keyed by card, as
+    // the use and the holders are.
+    void setGpuVram(const QHash<QString, QHash<qint64, qint64>> &vram) { m_gpuVram = vram; }
 
 Q_SIGNALS:
     void searchChanged();
@@ -156,7 +171,13 @@ private:
         qint64 memory = 0;
         qint64 disk = 0;
         qint64 network = 0;
-        double gpu = 0;
+        double gpu = 0; // the PC-wide figure, each process at its busiest card
+        // This item's use on each card, keyed "gpu"/"gpu1"/..., for the
+        // per-card top lists. A process on two cards has an entry under each.
+        QHash<QString, double> gpuByCard;
+        // The graphics memory this item's processes hold on each card, in
+        // bytes, keyed as gpuByCard is, summed over the item's processes.
+        QHash<QString, qint64> vramByCard;
         int group = 0;
         bool canEnd = true;
         bool restart = false;
@@ -215,7 +236,14 @@ private:
     // desktop's launcher (from a terminal, or by another program).
     QHash<QString, AppInfo> m_programs;
     qint64 m_programsRead = 0;
-    QHash<qint64, double> m_gpu;
+    // Per-card graphics use: "gpu"/"gpu1"/... -> pid -> percent. The first
+    // card's key is "gpu" so the deep link and the old single-card view still
+    // work; later cards are "gpu1", "gpu2", ...
+    QHash<QString, QHash<qint64, double>> m_gpu;
+    // Per-card DRM fd holders: "gpu"/"gpu1"/... -> the pids holding it open.
+    QHash<QString, QSet<qint64>> m_gpuHolders;
+    // Per-card graphics memory: "gpu"/"gpu1"/... -> pid -> bytes held.
+    QHash<QString, QHash<qint64, qint64>> m_gpuVram;
     WinMode::Status m_winStatus;
     double m_winCpuSeconds = -1;
     qint64 m_winSampled = 0;

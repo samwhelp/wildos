@@ -4,6 +4,10 @@
     <context>
         <name>Format</name>
         <message>
+            <source>%1 GB</source>
+            <translation>%1 GB</translation>
+        </message>
+        <message>
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
@@ -1139,6 +1143,10 @@
             <translation>Γραφικά</translation>
         </message>
         <message>
+            <source>Graphics %1</source>
+            <translation>Γραφικά %1</translation>
+        </message>
+        <message>
             <source>Windows mode</source>
             <translation>Λειτουργία Windows</translation>
         </message>
@@ -1504,6 +1512,18 @@
         <message>
             <source>Nothing is using it right now.</source>
             <translation>Αυτή τη στιγμή δεν το χρησιμοποιεί τίποτα.</translation>
+        </message>
+        <message>
+            <source>uses this card</source>
+            <translation>χρησιμοποιεί αυτήν την κάρτα</translation>
+        </message>
+        <message>
+            <source>The driver doesn't report how busy each app is, so these are the apps holding the card open.</source>
+            <translation>Το πρόγραμμα οδήγησης δεν αναφέρει πόσο απασχολημένη είναι κάθε εφαρμογή, επομένως αυτές είναι οι εφαρμογές που κρατούν ανοιχτή την κάρτα.</translation>
+        </message>
+        <message>
+            <source>%1 graphics memory</source>
+            <translation>Μνήμη γραφικών: %1</translation>
         </message>
     </context>
     <context>
