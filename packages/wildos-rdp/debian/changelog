@@ -1,3 +1,10 @@
+wildos-rdp (0.1.53) trixie; urgency=medium
+
+  * Restarting or shutting down Windows from its desktop is a normal end, not
+    a crash to report (#560).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 16:45:00 +0000
+
 wildos-rdp (0.1.52) trixie; urgency=medium
 
   * The menu of a Windows tray icon keeps its own size on a desktop with

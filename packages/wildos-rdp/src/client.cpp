@@ -985,6 +985,32 @@ void Client::stop()
     }
 }
 
+// Two reasons MS-RDPBCGR has and FreeRDP calls ERRINFO_UNKNOWN: Windows is
+// shutting down, or restarting.
+static constexpr UINT32 ServerShutdown = 0x00000019;
+static constexpr UINT32 ServerReboot = 0x0000001A;
+
+static QString endInfoName(UINT32 info)
+{
+    switch (info) {
+    case ServerShutdown:
+        return QStringLiteral("ERRINFO_SERVER_SHUTDOWN");
+    case ServerReboot:
+        return QStringLiteral("ERRINFO_SERVER_REBOOT");
+    default:
+        return QString::fromUtf8(freerdp_get_error_info_name(info));
+    }
+}
+
+// Signing out, closing the session, and shutting down or restarting Windows
+// are all asked for; restarting it after updates was reported as a crash
+// (#560).
+static bool endedNormally(UINT32 info)
+{
+    return info == ERRINFO_LOGOFF_BY_USER || info == ERRINFO_RPC_INITIATED_DISCONNECT_BY_USER
+        || info == ServerShutdown || info == ServerReboot;
+}
+
 void Client::run()
 {
     freerdp *instance = m_context->instance;
@@ -1025,10 +1051,14 @@ void Client::run()
         const UINT32 info = freerdp_error_info(instance);
         if (info != ERRINFO_SUCCESS) {
             const std::lock_guard<std::mutex> lock(m_endMutex);
-            m_endInfo = QString::fromUtf8(freerdp_get_error_info_name(info));
+            m_endInfo = endInfoName(info);
         }
-        if (error.isEmpty() && info != ERRINFO_SUCCESS && info != ERRINFO_LOGOFF_BY_USER && info != ERRINFO_RPC_INITIATED_DISCONNECT_BY_USER) {
-            error = QString::fromUtf8(freerdp_get_error_info_name(info));
+        if (endedNormally(info)) {
+            // The reason is also FreeRDP's last error, which the loop above
+            // took for a failure.
+            error.clear();
+        } else if (error.isEmpty() && info != ERRINFO_SUCCESS) {
+            error = endInfoName(info);
         }
         if (!error.isEmpty()) {
             qWarning("wildos-rdp: disconnected: %s", qPrintable(error));
