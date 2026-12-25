@@ -1,3 +1,10 @@
+wildos-store (0.1.60) trixie; urgency=medium
+
+  * Steam has its own icon in the Store before and while it installs. It
+    was shown as a pile of boxes.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 16:15:00 +0000
+
 wildos-store (0.1.59) trixie; urgency=medium
 
   * The Library is called Installed in Chinese, no longer a music library.

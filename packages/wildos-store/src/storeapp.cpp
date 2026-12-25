@@ -318,6 +318,12 @@ QString StoreApp::iconSource() const
         }
     }
 
+    // The icon chosen for the app, before the catalogue's: Debian's picture
+    // for Steam, whose package is only an installer, is a pile of boxes.
+    if (r->curated && !r->curated->icon.isEmpty() && QIcon::hasThemeIcon(r->curated->icon)) {
+        return themeIcon(r->curated->icon);
+    }
+
     // Worked out when the catalogue was built (see iconFor in catalog.cpp).
     const bool flat = source() == QLatin1String("flatpak");
     const QString &first = flat ? r->flatIcon : r->aptIcon;
