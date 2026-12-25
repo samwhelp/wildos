@@ -1008,7 +1008,8 @@ Rectangle {
                         const name = fromLabel.mapToItem(senderRow, 0, 0);
                         const at = eventPoint.position;
                         const onPicture = at.x < name.x;
-                        const onName = at.x <= name.x + Math.max(fromLabel.implicitWidth, 60) && at.y <= name.y + fromLabel.height;
+                        const end = fromAddress.visible ? fromAddress.x + Math.min(fromAddress.implicitWidth, fromAddress.width) : Math.max(fromLabel.implicitWidth, 60);
+                        const onName = at.x <= name.x + end && at.y <= name.y + fromLabel.height;
                         if (onPicture || onName) {
                             senderMenu.popup(senderRow, eventPoint.position.x, eventPoint.position.y);
                         }
@@ -1047,22 +1048,32 @@ Rectangle {
                     Layout.fillWidth: true
                     spacing: 2
 
-                    UI.Label {
-                        id: fromLabel
+                    // The address is always beside the name, as a sender can
+                    // give any name they like.
+                    RowLayout {
                         Layout.fillWidth: true
-                        text: details.mail.fromName
-                        size: 14
-                        font.weight: UI.Style.weightSemiBold
-                        elide: Text.ElideRight
+                        spacing: 8
 
-                        UI.Tooltip {
-                            visible: fromHover.hovered && !senderMenu.opened
-                            text: details.mail.fromAddress
-                            // By the name, not halfway along the row.
-                            x: Math.min(fromLabel.implicitWidth, fromLabel.width) / 2 - width / 2
+                        UI.Label {
+                            id: fromLabel
+                            Layout.fillWidth: true
+                            Layout.maximumWidth: Math.ceil(implicitWidth)
+                            text: details.mail.fromName
+                            size: 14
+                            font.weight: UI.Style.weightSemiBold
+                            elide: Text.ElideRight
                         }
-                        HoverHandler {
-                            id: fromHover
+                        UI.Label {
+                            id: fromAddress
+                            Layout.fillWidth: true
+                            // A long name gives way before the address does.
+                            Layout.minimumWidth: Math.min(Math.ceil(implicitWidth), parent.width * 0.6)
+                            visible: text.length > 0 && text !== details.mail.fromName
+                            text: details.mail.fromAddress
+                            size: 12
+                            color: UI.Style.inkMuted
+                            // The end is the part that says who runs it.
+                            elide: Text.ElideMiddle
                         }
                     }
                     RowLayout {

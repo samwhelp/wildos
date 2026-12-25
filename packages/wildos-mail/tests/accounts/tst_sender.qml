@@ -78,9 +78,24 @@ TestCase {
         compare(asked, [["contact", "Ann", "ann@good.test"]]);
         choose("New message");
         compare(asked[1], ["link", "mailto:ann@good.test"]);
+        // The address is beside the name, and has the menu too.
+        const address = shown("ann@good.test");
+        verify(address);
+        compare(address.truncated, false);
+        verify(address.mapToItem(reading, 0, 0).x > shown("Ann").mapToItem(reading, 0, 0).x);
+        mouseClick(address, 5, address.height / 2, Qt.RightButton);
+        tryVerify(() => shown("Add to contacts") !== null);
+        wait(300);
+        keyClick(Qt.Key_Escape);
+        tryVerify(() => shown("Add to contacts") === null);
+        // The people it was sent to are not the sender.
+        const to = find(reading, i => i.visible && typeof i.text === "string" && i.text.startsWith("To: ") && i.width > 0);
+        verify(to);
+        mouseClick(to, 5, to.height / 2, Qt.RightButton);
+        wait(300);
+        compare(shown("Add to contacts"), null);
         // Far along the row is not the sender.
-        const name = shown("Ann");
-        mouseClick(name, name.width - 5, name.height / 2, Qt.RightButton);
+        mouseClick(address, reading.width - address.mapToItem(reading, 0, 0).x - 330, address.height / 2, Qt.RightButton);
         wait(300);
         compare(shown("Add to contacts"), null);
         reading.visible = false;
