@@ -1,3 +1,10 @@
+wildos-settings (0.1.331) trixie; urgency=medium
+
+  * Connecting to an OpenVPN file you add asks only for your password, not
+    for a Key Password as well, when its key has none.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 11:29:56 +0000
+
 wildos-settings (0.1.330) trixie; urgency=medium
 
   * Mullvad is no longer offered for encrypted DNS, as it closed on 2

@@ -78,6 +78,20 @@ inline QString dnsChoice(const QStringList &servers, bool ignoreAuto)
     return QStringLiteral("custom");
 }
 
+// Whether an OpenVPN file holds its private key without a password on it.
+// A locked key says ENCRYPTED, in its first line or, in the older format,
+// the one after.
+inline bool openKey(const QString &ovpn)
+{
+    const qsizetype start = ovpn.indexOf(QLatin1String("<key>"));
+    const qsizetype end = ovpn.indexOf(QLatin1String("</key>"), start);
+    if (start < 0 || end < 0) {
+        return false;
+    }
+    const QString key = ovpn.mid(start, end - start);
+    return key.contains(QLatin1String("PRIVATE KEY-----")) && !key.contains(QLatin1String("ENCRYPTED"));
+}
+
 // Mullvad switched its public DNS servers off on 2 November 2026 and sent
 // people to Quad9 (#538). True for a network that uses nothing else, which
 // can't look up any name.

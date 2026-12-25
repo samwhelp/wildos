@@ -917,8 +917,14 @@ void NetworkSettings::importFile(const QString &path, const QString &type, const
                   return;
               }
               // A VPN starts only when the person turns it on.
-              nmcli({QStringLiteral("connection"), QStringLiteral("modify"), match.captured(1), QStringLiteral("connection.id"), name,
-                     QStringLiteral("connection.autoconnect"), QStringLiteral("no")},
+              QStringList change{QStringLiteral("connection"), QStringLiteral("modify"), match.captured(1), QStringLiteral("connection.id"), name,
+                                 QStringLiteral("connection.autoconnect"), QStringLiteral("no")};
+              if (type == QLatin1String("openvpn") && NetShared::openKey(text)) {
+                  // 4 is "not required". Without it connecting asks for a Key
+                  // Password beside the account's own, for a key that has none.
+                  change << QStringLiteral("+vpn.data") << QStringLiteral("cert-pass-flags=4");
+              }
+              nmcli(change,
                     [this, name, type, text, uuid = match.captured(1)](bool, const QString &) {
                         setBusy(QString());
                         scheduleRefresh();

@@ -24,6 +24,14 @@ private Q_SLOTS:
         QFETCH(bool, moves);
         QCOMPARE(NetShared::onlyMullvadDns(servers), moves);
     }
+    void openKey()
+    {
+        const QString file = QStringLiteral("client\nauth-user-pass\n<key>\n%1\nMIIE\n-----END PRIVATE KEY-----\n</key>\n");
+        QVERIFY(NetShared::openKey(file.arg(QStringLiteral("-----BEGIN PRIVATE KEY-----"))));
+        QVERIFY(!NetShared::openKey(file.arg(QStringLiteral("-----BEGIN ENCRYPTED PRIVATE KEY-----"))));
+        QVERIFY(!NetShared::openKey(file.arg(QStringLiteral("-----BEGIN RSA PRIVATE KEY-----\nProc-Type: 4,ENCRYPTED"))));
+        QVERIFY(!NetShared::openKey(QStringLiteral("client\nkey client.key\n")));
+    }
     void mullvadIsNoLongerOffered()
     {
         QVERIFY(!NetShared::provider(QStringLiteral("mullvad")));
