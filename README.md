@@ -428,7 +428,7 @@ Help is welcome, and so are reports of how Wild OS runs on your hardware.
 
 ## Contributors
 
-**Code and translations:** [stevedat](https://github.com/stevedat)
+**Code and translations:** [stevedat](https://github.com/stevedat), [falcones2401](https://github.com/falcones2401), [scorpion81](https://github.com/scorpion81), [suiang](https://github.com/suiang)
 
 **Community:** [Coal-public](https://github.com/Coal-public), who runs the Wild OS [Discord](https://discord.gg/N58PBYKJDv)
 

@@ -1,3 +1,9 @@
+wildos-settings (0.1.335) trixie; urgency=medium
+
+  * falcones2401, scorpion81 and suiang join the credits in About.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 13:22:48 +0000
+
 wildos-settings (0.1.334) trixie; urgency=medium
 
   * Keyboard shortcuts lists the Run box on Win+R, and Open Start on Win,
