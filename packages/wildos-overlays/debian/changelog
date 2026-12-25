@@ -1,3 +1,12 @@
+wildos-overlays (0.1.30) trixie; urgency=medium
+
+  * The keyboard layout and volume pop-ups no longer take the keyboard for two
+    seconds after a screen was switched off or slept. The pop-up is placed
+    again whenever its window is made afresh, not only when the new one has
+    another address in memory (#562).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 16:45:00 +0000
+
 wildos-overlays (0.1.29) trixie; urgency=medium
 
   * Win+R opens a Run box, as on Windows 11, in the bottom left corner

@@ -127,9 +127,10 @@ private:
     bool m_fromScreenEdge = false;
     bool m_mainDisplay = false;
     bool m_complete = false;
-    // The native window the layer surface was set up on, to notice when Qt
-    // replaces it.
-    const void *m_handle = nullptr;
+    // Whether a layer surface was set up, and whether Qt has since taken
+    // its native window away, so the next one needs it again.
+    bool m_placed = false;
+    bool m_remake = false;
 };
 
 Q_DECLARE_OPERATORS_FOR_FLAGS(OverlayPlacement::Edges)

@@ -161,11 +161,17 @@ bool OverlayPlacement::eventFilter(QObject *watched, QEvent *event)
     // is an ordinary window unless it is made a layer surface again before it
     // is shown: the OSD then sat in the middle of the screen until the next
     // sign-in.
-    if (watched == m_window && event->type() == QEvent::PlatformSurface
-        && static_cast<QPlatformSurfaceEvent *>(event)->surfaceEventType() == QPlatformSurfaceEvent::SurfaceCreated && wayland()
-        && m_handle && m_window->handle() != m_handle) {
-        delete LayerShellQt::Window::get(m_window);
-        apply();
+    // The old window going is what marks it, not a new address: the new one
+    // is often made where the old one was, and an OSD missed that way was an
+    // ordinary window that took the keyboard while it showed (#562).
+    if (watched == m_window && event->type() == QEvent::PlatformSurface && wayland()) {
+        if (static_cast<QPlatformSurfaceEvent *>(event)->surfaceEventType() == QPlatformSurfaceEvent::SurfaceAboutToBeDestroyed) {
+            m_remake = m_placed;
+        } else if (m_remake) {
+            m_remake = false;
+            delete LayerShellQt::Window::get(m_window);
+            apply();
+        }
     }
     // The slide is a property of the surface, which is made afresh every
     // time the window is shown.
@@ -211,7 +217,7 @@ void OverlayPlacement::apply()
     if (!surface) {
         return;
     }
-    m_handle = m_window->handle();
+    m_placed = true;
     surface->setScope(m_scope);
     surface->setLayer(LayerShellQt::Window::Layer(m_layer));
     surface->setKeyboardInteractivity(LayerShellQt::Window::KeyboardInteractivity(m_keyboard));
