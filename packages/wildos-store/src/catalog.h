@@ -193,6 +193,9 @@ class Catalog : public QObject
     QML_SINGLETON
 
     Q_PROPERTY(bool ready READ isReady NOTIFY readyChanged)
+    // Whether the apps installed from Flatpak have been read, the ones no
+    // catalogue lists included.
+    Q_PROPERTY(bool installsKnown READ installsKnown NOTIFY installsKnownChanged)
     // Bumps when the list of apps changes; pages showing lists of apps bind
     // to it. stateRevision bumps when what is installed, updatable or busy
     // changes, which only the Installed and Updates pages list by.
@@ -229,6 +232,7 @@ public:
     void startBackgroundWork();
 
     bool isReady() const { return m_ready; }
+    bool installsKnown() const { return m_installsKnown; }
     // Background prefetch (wildos-store --prefetch): read the catalogues but
     // leave PackageKit alone, so no package refresh runs for it. Set before
     // the Catalog is made.
@@ -360,6 +364,7 @@ public:
 
 Q_SIGNALS:
     void readyChanged();
+    void installsKnownChanged();
     void catalogRevisionChanged();
     void stateRevisionChanged();
     void revisionChanged();
@@ -450,6 +455,7 @@ private:
     bool m_osLoaded = false;
     bool m_flatLoaded = false;
     bool m_ready = false;
+    bool m_installsKnown = false;
     bool m_fromSnapshot = false;
     bool m_started = false;
     bool m_building = false;

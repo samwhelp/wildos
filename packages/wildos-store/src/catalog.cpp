@@ -626,10 +626,18 @@ Catalog::Catalog(QObject *parent)
     });
 
     connect(m_flatpak, &FlatpakBackend::appstreamChanged, this, &Catalog::loadFlatpakPool);
-    connect(m_flatpak, &FlatpakBackend::installedChanged, this, [this, installsChanged] {
+    auto installsRead = [this] {
+        if (!m_installsKnown) {
+            m_installsKnown = true;
+            Q_EMIT installsKnownChanged();
+        }
+    };
+    connect(m_flatpak, &FlatpakBackend::installedChanged, this, [this, installsChanged, installsRead] {
         refreshLooseUpdates();
         installsChanged();
+        installsRead();
     });
+    connect(m_flatpak, &FlatpakBackend::unavailable, this, installsRead);
     // Titles of the sources an app's page names.
     connect(m_flatpak, &FlatpakBackend::sourcesChanged, this, &Catalog::bumpState);
     connect(m_flatpak, &FlatpakBackend::updatesChanged, this, [this] {
@@ -1247,12 +1255,11 @@ void Catalog::refreshLooseUpdates()
         r.searchName = r.flatName.toLower();
         loose.insert(key, r);
     }
-    // Installed apps no catalogue lists, updated in the last month, so
-    // Updated recently has them by name after the Store is opened again.
-    const qint64 since = QDateTime::currentDateTime().addDays(-30).toMSecsSinceEpoch();
+    // Installed apps no catalogue lists, such as one from a .flatpak file,
+    // so the Library has them and Start's Uninstall finds their page.
     for (const FlatpakDeployed &d : m_flatpak->deployedApps()) {
         const QString key = looseKey(d.id);
-        if (listed.contains(d.id) || loose.contains(key) || d.deployed < since) {
+        if (listed.contains(d.id) || loose.contains(key)) {
             continue;
         }
         Record r;
@@ -1320,7 +1327,19 @@ QString Catalog::resolve(const QString &query) const
     if (q.startsWith(QLatin1String("app/"))) {
         q = q.section(QLatin1Char('/'), 1, 1);
     }
-    return keyFor(q);
+    const QString key = keyFor(q);
+    if (!key.isEmpty()) {
+        return key;
+    }
+    if (q.endsWith(QLatin1String(".desktop"))) {
+        q.chop(8);
+    }
+    for (auto it = m_loose.cbegin(); it != m_loose.cend(); ++it) {
+        if (it->flatpakId.compare(q, Qt::CaseInsensitive) == 0 && isInstalled(it.key())) {
+            return it.key();
+        }
+    }
+    return {};
 }
 
 QString Catalog::source(const QString &key) const
@@ -1974,6 +1993,11 @@ QStringList Catalog::installedApps() const
     for (const QString &key : m_sorted) {
         if (isInstalled(key)) {
             named.append({const_cast<Catalog *>(this)->app(key)->name(), key});
+        }
+    }
+    for (auto it = m_loose.cbegin(); it != m_loose.cend(); ++it) {
+        if (isInstalled(it.key())) {
+            named.append({const_cast<Catalog *>(this)->app(it.key())->name(), it.key()});
         }
     }
     QCollator collator(RegionLocale::collation());

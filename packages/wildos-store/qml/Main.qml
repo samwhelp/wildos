@@ -284,6 +284,14 @@ UI.AppWindow {
         }
     }
 
+    function openPending() {
+        if (Catalog.ready && pending) {
+            const p = pending;
+            pending = null;
+            openTarget(p.app, p.text, p.page);
+        }
+    }
+
     // From the command line, D-Bus and appstream: links. A package file
     // comes as page "file" with its path in app, and needs no catalogue.
     function openTarget(app, text, page) {
@@ -324,6 +332,10 @@ UI.AppWindow {
             const key = Catalog.resolve(app);
             if (key.length > 0) {
                 openApp(key);
+            } else if (!Catalog.installsKnown) {
+                // It may be an installed app no catalogue lists.
+                pending = { app: app, text: text, page: page };
+                return;
             } else {
                 const id = app.replace(/^appstream:\/*/, "").replace(/\.desktop$/, "");
                 const outside = Catalog.installedOutside(id);
@@ -367,11 +379,10 @@ UI.AppWindow {
     Connections {
         target: Catalog
         function onReadyChanged() {
-            if (Catalog.ready && root.pending) {
-                const p = root.pending;
-                root.pending = null;
-                root.openTarget(p.app, p.text, p.page);
-            }
+            root.openPending();
+        }
+        function onInstallsKnownChanged() {
+            root.openPending();
         }
         function onInstalled(key) {
             toast.showFor(key, "installed");
