@@ -1691,7 +1691,7 @@ Keep everything you do.</source>
         <name>LibraryPage</name>
         <message>
             <source>Library</source>
-            <translation>媒體櫃</translation>
+            <translation>已安裝</translation>
         </message>
         <message>
             <source>Getting the list of apps</source>
@@ -1881,7 +1881,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Library</source>
-            <translation>媒體櫃</translation>
+            <translation>已安裝</translation>
         </message>
         <message>
             <source>Search</source>
