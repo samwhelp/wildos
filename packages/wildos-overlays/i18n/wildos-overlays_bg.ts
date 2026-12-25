@@ -261,4 +261,66 @@
             <translation>Клипборд</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Проверете кавичките в „%1“ и опитайте отново.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS не може да намери „%1“. Проверете дали сте въвели името правилно и опитайте отново.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Натиснете Enter за затваряне.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Изпълнение</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Преглед</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Въведете името на програма, папка, документ или интернет ресурс и Wild OS ще го отвори.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Отваряне:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Отваряне</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Скорошни</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Изпълнение като администратор</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Или натиснете Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Преглед…</translation>
+        </message>
+    </context>
 </TS>

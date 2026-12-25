@@ -262,4 +262,66 @@
             <translation>Буфер обмена</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Проверьте кавычки в «%1» и повторите попытку.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS не удается найти «%1». Проверьте, правильно ли введено имя, и повторите попытку.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Нажмите Enter, чтобы закрыть.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Выполнить</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Обзор</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Введите имя программы, папки, документа или ресурса Интернета, и Wild OS откроет его.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Открыть:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Открыть</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Последние</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Запуск от имени администратора</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Или нажмите Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>ОК</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отмена</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Обзор…</translation>
+        </message>
+    </context>
 </TS>

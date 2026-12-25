@@ -261,4 +261,66 @@
             <translation>Leikepöytä</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Tarkista lainausmerkit kohdassa ”%1” ja yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS ei löydä kohdetta ”%1”. Tarkista, että kirjoitit nimen oikein, ja yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Sulje painamalla Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Suorita</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Selaa</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Kirjoita ohjelman, kansion, asiakirjan tai Internet-resurssin nimi, niin Wild OS avaa sen.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Avaa:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Avaa</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Viimeaikaiset</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Suorita järjestelmänvalvojana</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Tai paina Ctrl+Vaihto+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Selaa…</translation>
+        </message>
+    </context>
 </TS>

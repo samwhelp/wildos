@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Wild OS Run box keys
+Exec=/usr/libexec/wildos/run-keys
+OnlyShowIn=KDE;
+NoDisplay=true
+X-KDE-autostart-phase=2

@@ -262,4 +262,66 @@
             <translation>Schránka</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Skontrolujte úvodzovky v „%1“ a skúste to znova.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS nemôže nájsť „%1“. Skontrolujte, či ste názov zadali správne, a skúste to znova.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Stlačením klávesu Enter okno zatvoríte.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Spustiť</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Prehľadávať</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Zadajte názov programu, priečinka, dokumentu alebo internetového zdroja a Wild OS ho otvorí.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Otvoriť:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otvoriť</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Nedávne</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Spustiť ako správca</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Alebo stlačte Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušiť</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Prehľadávať…</translation>
+        </message>
+    </context>
 </TS>

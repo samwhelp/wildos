@@ -261,4 +261,66 @@
             <translation>Presse-papiers</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Vérifiez les guillemets dans « %1 », puis réessayez.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS ne trouve pas « %1 ». Vérifiez que vous avez entré le nom correctement, puis réessayez.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Appuyez sur Entrée pour fermer.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Exécuter</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Parcourir</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Entrez le nom d’un programme, d’un dossier, d’un document ou d’une ressource Internet, et Wild OS l’ouvrira pour vous.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Ouvrir :</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Ouvrir</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Récents</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Exécuter en tant qu’administrateur</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Ou appuyez sur Ctrl+Maj+Entrée</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuler</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Parcourir…</translation>
+        </message>
+    </context>
 </TS>

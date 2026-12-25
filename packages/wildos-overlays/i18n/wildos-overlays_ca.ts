@@ -261,4 +261,66 @@
             <translation>Porta-retalls</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Comproveu les cometes de «%1» i torneu-ho a provar.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS no troba «%1». Assegureu-vos que heu escrit bé el nom i torneu-ho a provar.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Premeu Retorn per tancar.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Executa</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Examina</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Escriviu el nom d'un programa, una carpeta, un document o un recurs d'Internet i Wild OS l'obrirà.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Obre:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Obre</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Recents</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Executa com a administrador</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>O premeu Ctrl+Maj+Retorn</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>D'acord</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Examina…</translation>
+        </message>
+    </context>
 </TS>

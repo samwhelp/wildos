@@ -20,6 +20,9 @@ Build-Depends:
  libkf6guiaddons-dev,
  libkf6dbusaddons-dev,
  libkf6config-dev,
+ libkf6kio-dev,
+ libkf6service-dev,
+ libkf6coreaddons-dev,
  unicode-data,
  unicode-cldr-core,
 Standards-Version: 4.7.0
@@ -45,13 +48,19 @@ Depends:
  qml6-module-qtquick-templates,
  qml6-module-qtquick-window,
  qml6-module-qtqml-workerscript,
+ qml6-module-qtquick-dialogs,
+ pkexec,
+ kio-admin,
  fonts-noto-color-emoji,
-Description: Wild OS pop-ups: clipboard history and emoji
+Description: Wild OS pop-ups: clipboard history, emoji and Run
  The overlays Windows people reach for by shortcut:
  .
   * Win+V and Win+full stop: one panel for clipboard history (Klipper's,
     with pins that survive a restart), emoji and symbols, pasted straight
     into the app you were using.
+  * Win+R: the Run box, which opens a program, folder, document or web
+    address by name, knows the Windows names (cmd, control, ms-settings:)
+    and can run things as administrator.
   * The QML pieces the shell and Capture use for their toasts, on-screen
     displays and overlays: placing a window on a screen edge above
     everything, and Caps Lock and Num Lock state.

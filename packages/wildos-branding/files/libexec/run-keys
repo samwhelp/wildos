@@ -1,0 +1,68 @@
+#!/bin/sh
+# Moves Win+R from Start to the Run box (org.wildos.rundialog), as on
+# Windows. New accounts get this from their shortcut file; accounts made
+# before it are changed once, from the session's autostart. The shortcut
+# service holds its settings in memory and writes them back, so the change
+# goes through it rather than into the file.
+
+set -u
+
+state=${XDG_STATE_HOME:-$HOME/.local/state}/wildos
+marker=$state/run-keys
+[ -e "$marker" ] && exit 0
+# The Run box itself is not installed: Win+R keeps opening Start.
+[ -e /usr/share/applications/org.wildos.rundialog.desktop ] || exit 0
+
+# Win+R as Qt writes it: Qt::META | Qt::Key_R.
+meta_r=268435538
+
+accel() {
+    busctl --user call org.kde.kglobalaccel /kglobalaccel org.kde.KGlobalAccel "$@"
+}
+keys() {
+    accel shortcutKeys as 4 "$1" "$2" "$1" "$2"
+}
+names() {
+    busctl --user call org.kde.kglobalaccel "/component/$1" org.kde.kglobalaccel.Component shortcutNames 2>/dev/null
+}
+# An action's key combinations, one per line, each as its four numbers.
+combos() {
+    keys "$1" "$2" 2>/dev/null | awk '{ n = $2; i = 3; for (j = 0; j < n; j++) { c = $i; s = ""; for (k = 1; k <= c; k++) s = s " " $(i + k); if (s !~ /^( 0)+$/) print substr(s, 2); i += c + 1 } }'
+}
+# Sets an action's key combinations to the lines on standard input.
+set_combos() {
+    n=0 args=
+    while read -r combo; do
+        [ -n "$combo" ] || continue
+        n=$((n + 1))
+        args="$args 4 $combo"
+    done
+    # shellcheck disable=SC2086
+    accel setForeignShortcutKeys 'asa(ai)' 4 "$1" "$2" "$1" "$2" "$n" $args >/dev/null
+}
+
+# The shortcut service learns the Run box's shortcut from its desktop file
+# as the session starts; one installed during this session is known from
+# the next sign-in, so try again then.
+i=0
+until names org_wildos_rundialog_desktop | grep -q '"_launch"'; do
+    i=$((i + 1))
+    [ "$i" -ge 60 ] && exit 0
+    sleep 1
+done
+
+# Start keeps its other keys (Win, Win+S, Alt+F1); someone who gave Win+R
+# to something else keeps that.
+if combos plasmashell "activate application launcher" | grep -q "^$meta_r "; then
+    combos plasmashell "activate application launcher" | grep -v "^$meta_r " |
+        set_combos plasmashell "activate application launcher" || exit 0
+fi
+# Win+R goes to the Run box once nothing else holds it.
+if ! combos org.wildos.rundialog.desktop _launch | grep -q "^$meta_r "; then
+    if accel actionList '(ai)' 4 "$meta_r" 0 0 0 | grep -q '^as 0'; then
+        { combos org.wildos.rundialog.desktop _launch; echo "$meta_r 0 0 0"; } |
+            set_combos org.wildos.rundialog.desktop _launch || exit 0
+    fi
+fi
+
+mkdir -p "$state" && : > "$marker"

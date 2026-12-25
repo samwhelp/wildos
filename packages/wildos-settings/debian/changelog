@@ -1,3 +1,10 @@
+wildos-settings (0.1.334) trixie; urgency=medium
+
+  * Keyboard shortcuts lists the Run box on Win+R, and Open Start on Win,
+    Win+S and Alt+F1.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 12:39:35 +0000
+
 wildos-settings (0.1.333) trixie; urgency=medium
 
   * A page opened from Gaming, or any other section that lists it, says so

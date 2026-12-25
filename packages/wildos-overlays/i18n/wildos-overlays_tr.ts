@@ -260,4 +260,66 @@
             <translation>Pano</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>"%1" içindeki tırnak işaretlerini denetleyip yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS "%1" öğesini bulamıyor. Adı doğru yazdığınızdan emin olup yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Kapatmak için Enter tuşuna basın.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Çalıştır</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Gözat</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Bir programın, klasörün, belgenin veya internet kaynağının adını yazın, Wild OS sizin için açsın.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Aç:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Aç</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Son kullanılanlar</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Yönetici olarak çalıştır</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Veya Ctrl+Shift+Enter tuşlarına basın</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>Tamam</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Gözat…</translation>
+        </message>
+    </context>
 </TS>

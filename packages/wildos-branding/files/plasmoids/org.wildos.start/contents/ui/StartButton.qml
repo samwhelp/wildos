@@ -140,9 +140,9 @@ MouseArea {
         if (entries.length > 0) {
             entries.push({ separator: true });
         }
-        // Win+S and Win+R open Start, where typing searches and runs.
+        // Win+S opens Start, where typing searches; Win+R the Run box.
         entries.push({ text: qsTr("Search"), icon: "search", accessKey: "S", shortcut: "Win+S", run: () => start.expanded = true });
-        entries.push({ text: qsTr("Run"), icon: "menu-run", accessKey: "R", shortcut: "Win+R", run: () => start.expanded = true });
+        entries.push({ text: qsTr("Run"), icon: "menu-run", accessKey: "R", shortcut: "Win+R", run: () => start.openRun() });
         entries.push({ separator: true });
         const power = [
             { text: qsTr("Sign out"), icon: "sign-out", accessKey: "I", run: () => session.requestLogout(Sessions.SessionManagement.ConfirmationMode.Skip) }

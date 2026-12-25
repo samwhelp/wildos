@@ -265,4 +265,66 @@
             <translation>الحافظة</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>تحقق من علامات الاقتباس في "%1"، ثم حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>يتعذر على Wild OS العثور على "%1". تأكد من كتابة الاسم بشكل صحيح، ثم حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>اضغط على Enter للإغلاق.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>تشغيل</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>استعراض</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>اكتب اسم برنامج أو مجلد أو مستند أو مورد إنترنت، وسيفتحه Wild OS لك.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>فتح:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>فتح</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>الأحدث</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>تشغيل كمسؤول</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>أو اضغط على Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>موافق</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>استعراض…</translation>
+        </message>
+    </context>
 </TS>

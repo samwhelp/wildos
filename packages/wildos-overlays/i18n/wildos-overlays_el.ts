@@ -261,4 +261,66 @@
             <translation>Πρόχειρο</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Ελέγξτε τα εισαγωγικά στο «%1» και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Το Wild OS δεν μπορεί να βρει το «%1». Βεβαιωθείτε ότι πληκτρολογήσατε σωστά το όνομα και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Πατήστε Enter για κλείσιμο.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Εκτέλεση</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Αναζήτηση</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Πληκτρολογήστε το όνομα ενός προγράμματος, φακέλου, εγγράφου ή πόρου Internet και το Wild OS θα το ανοίξει για εσάς.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Άνοιγμα:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Άνοιγμα</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Πρόσφατα</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Εκτέλεση ως διαχειριστής</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Ή πατήστε Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Αναζήτηση…</translation>
+        </message>
+    </context>
 </TS>

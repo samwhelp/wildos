@@ -1,3 +1,18 @@
+wildos-overlays (0.1.29) trixie; urgency=medium
+
+  * Win+R opens a Run box, as on Windows 11, in the bottom left corner
+    above Start. Type the name of a program, folder, document or web
+    address and it opens; the arrow lists what was run before. The Windows
+    names work too: cmd, control, taskmgr, notepad, appwiz.cpl,
+    ms-settings: pages and shell: folders such as shell:downloads. A
+    program without a window, or a command line with pipes, runs in
+    Terminal, which stays open so its output can be read. Run as
+    administrator, or Ctrl+Shift+Enter, asks for an administrator's
+    password first. Based on the Run dialog by falcones2401
+    (discussion #301).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 12:39:35 +0000
+
 wildos-overlays (0.1.28) trixie; urgency=medium
 
   * The clipboard panel reads and writes the clipboard for linked devices,

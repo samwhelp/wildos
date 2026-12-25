@@ -1,3 +1,12 @@
+wildos-branding (0.1.301) trixie; urgency=medium
+
+  * Win+R opens the new Run box instead of Start, on new accounts and,
+    once, on existing ones from their next sign-in; Win+S still opens
+    Start. Run on the Start button's right-click menu (Win+X) opens it too.
+    Based on the Run dialog by falcones2401 (discussion #301).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 12:39:35 +0000
+
 wildos-branding (0.1.300) trixie; urgency=medium
 
   * Ejecting the last USB drive closes its menu instead of leaving an

@@ -261,4 +261,66 @@
             <translation>Urklipp</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Kontrollera citattecknen i "%1" och försök igen.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS kan inte hitta "%1". Kontrollera att du skrev namnet rätt och försök igen.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Tryck på Retur för att stänga.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Kör</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Bläddra</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Skriv namnet på ett program, en mapp, ett dokument eller en Internetresurs så öppnar Wild OS det åt dig.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Öppna:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Öppna</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Senaste</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Kör som administratör</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Eller tryck på Ctrl+Skift+Retur</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Bläddra…</translation>
+        </message>
+    </context>
 </TS>

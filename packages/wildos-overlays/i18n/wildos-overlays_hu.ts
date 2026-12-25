@@ -260,4 +260,66 @@
             <translation>Vágólap</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Ellenőrizze az idézőjeleket itt: „%1”, majd próbálja újra.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>A Wild OS nem találja a következőt: „%1”. Ellenőrizze, hogy helyesen írta-e be a nevet, majd próbálja újra.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>A bezáráshoz nyomja meg az Enter billentyűt.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Futtatás</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Tallózás</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Írja be egy program, mappa, dokumentum vagy internetes erőforrás nevét, és a Wild OS megnyitja.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Megnyitás:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Megnyitás</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Legutóbbiak</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Futtatás rendszergazdaként</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Vagy nyomja le a Ctrl+Shift+Enter billentyűket</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Tallózás…</translation>
+        </message>
+    </context>
 </TS>

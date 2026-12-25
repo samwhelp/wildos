@@ -262,4 +262,66 @@
             <translation>Starpliktuve</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Pārbaudiet pēdiņas tekstā "%1" un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS nevar atrast "%1". Pārbaudiet, vai nosaukums ir ievadīts pareizi, un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Lai aizvērtu, nospiediet Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Palaist</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Pārlūkot</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Ierakstiet programmas, mapes, dokumenta vai interneta resursa nosaukumu, un Wild OS to atvērs.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Atvērt:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Atvērt</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Nesenie</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Palaist kā administratoram</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Vai nospiediet Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>Labi</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Pārlūkot…</translation>
+        </message>
+    </context>
 </TS>

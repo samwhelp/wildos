@@ -261,4 +261,66 @@
             <translation>क्लिपबोर्ड</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>"%1" में उद्धरण चिह्न जाँचें और फिर से कोशिश करें।</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS को "%1" नहीं मिला। पक्का करें कि आपने नाम सही टाइप किया है और फिर से कोशिश करें।</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>बंद करने के लिए Enter दबाएँ।</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>चलाएँ</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>ब्राउज़ करें</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>किसी प्रोग्राम, फ़ोल्डर, दस्तावेज़ या इंटरनेट संसाधन का नाम टाइप करें और Wild OS उसे आपके लिए खोल देगा।</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>खोलें:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>खोलें</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>हाल के</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>व्यवस्थापक के रूप में चलाएँ</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>या Ctrl+Shift+Enter दबाएँ</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>ठीक है</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>ब्राउज़ करें…</translation>
+        </message>
+    </context>
 </TS>

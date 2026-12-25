@@ -260,4 +260,66 @@
             <translation>คลิปบอร์ด</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>ตรวจสอบเครื่องหมายอัญประกาศใน "%1" แล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS ไม่พบ "%1" ตรวจสอบว่าคุณพิมพ์ชื่อถูกต้องแล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>กด Enter เพื่อปิด</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>เรียกใช้</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>เรียกดู</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>พิมพ์ชื่อโปรแกรม โฟลเดอร์ เอกสาร หรือทรัพยากรอินเทอร์เน็ต แล้ว Wild OS จะเปิดให้คุณ</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>เปิด:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>ล่าสุด</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>เรียกใช้ในฐานะผู้ดูแลระบบ</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>หรือกด Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>ตกลง</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>เรียกดู…</translation>
+        </message>
+    </context>
 </TS>

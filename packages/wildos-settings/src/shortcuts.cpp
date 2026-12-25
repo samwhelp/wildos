@@ -34,7 +34,8 @@ struct Known {
 // The order is the order on the page.
 const Known known[] = {
     {"plasmashell", "activate application launcher", QT_TRANSLATE_NOOP("Shortcuts", "Desktop"), QT_TRANSLATE_NOOP("Shortcuts", "Open Start"),
-     "Meta\tMeta+R\tMeta+S\tAlt+F1"},
+     "Meta\tMeta+S\tAlt+F1"},
+    {"org.wildos.rundialog.desktop", "_launch", QT_TRANSLATE_NOOP("Shortcuts", "Desktop"), QT_TRANSLATE_NOOP("Shortcuts", "Open the Run box"), "Meta+R"},
     {"kwin", "Overview", QT_TRANSLATE_NOOP("Shortcuts", "Desktop"), QT_TRANSLATE_NOOP("Shortcuts", "Task view"), "Meta+W\tMeta+Tab"},
     {"kwin", "Wild OS show desktop", QT_TRANSLATE_NOOP("Shortcuts", "Desktop"), QT_TRANSLATE_NOOP("Shortcuts", "Show the desktop"), "Meta+D"},
     {"kwin", "Wild OS start menu", QT_TRANSLATE_NOOP("Shortcuts", "Desktop"), QT_TRANSLATE_NOOP("Shortcuts", "Open the Start button's menu"), nullptr},

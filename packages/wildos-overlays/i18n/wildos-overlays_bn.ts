@@ -261,4 +261,66 @@
             <translation>ক্লিপবোর্ড</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>"%1"-এর উদ্ধৃতি চিহ্নগুলি দেখে নিয়ে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS "%1" খুঁজে পাচ্ছে না। নামটি ঠিকভাবে লিখেছেন কিনা দেখে নিয়ে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>বন্ধ করতে Enter টিপুন।</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>চালান</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>ব্রাউজ করুন</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>কোনো প্রোগ্রাম, ফোল্ডার, ডকুমেন্ট বা ইন্টারনেট রিসোর্সের নাম লিখুন, Wild OS সেটি খুলে দেবে।</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>খুলুন:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>খুলুন</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>সাম্প্রতিক</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>প্রশাসক হিসেবে চালান</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>অথবা Ctrl+Shift+Enter টিপুন</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>ঠিক আছে</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>ব্রাউজ করুন…</translation>
+        </message>
+    </context>
 </TS>

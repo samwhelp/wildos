@@ -261,4 +261,66 @@
             <translation>Klembord</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Controleer de aanhalingstekens in "%1" en probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS kan "%1" niet vinden. Controleer of je de naam goed hebt getypt en probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Druk op Enter om te sluiten.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Uitvoeren</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Bladeren</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Typ de naam van een programma, map, document of internetbron, en Wild OS opent het voor je.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Openen:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Openen</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Recent</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Als administrator uitvoeren</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Of druk op Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Bladeren…</translation>
+        </message>
+    </context>
 </TS>

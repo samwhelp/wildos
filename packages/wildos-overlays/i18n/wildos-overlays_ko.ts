@@ -260,4 +260,66 @@
             <translation>클립보드</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>"%1"의 따옴표를 확인한 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS에서 "%1"을(를) 찾을 수 없습니다. 이름을 올바르게 입력했는지 확인한 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>닫으려면 Enter 키를 누르세요.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>실행</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>찾아보기</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>프로그램, 폴더, 문서 또는 인터넷 리소스의 이름을 입력하면 Wild OS에서 열어 줍니다.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>열기:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>열기</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>최근 항목</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>관리자 권한으로 실행</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>또는 Ctrl+Shift+Enter를 누르세요</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>확인</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>찾아보기…</translation>
+        </message>
+    </context>
 </TS>

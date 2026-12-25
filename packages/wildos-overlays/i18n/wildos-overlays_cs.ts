@@ -262,4 +262,66 @@
             <translation>Schránka</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Zkontrolujte uvozovky v „%1“ a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS nemůže najít „%1“. Zkontrolujte, zda jste název zadali správně, a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Stisknutím klávesy Enter okno zavřete.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Spustit</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Procházet</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Zadejte název programu, složky, dokumentu nebo internetového zdroje a Wild OS jej otevře.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Otevřít:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otevřít</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Nedávné</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Spustit jako správce</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Nebo stiskněte Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Procházet…</translation>
+        </message>
+    </context>
 </TS>

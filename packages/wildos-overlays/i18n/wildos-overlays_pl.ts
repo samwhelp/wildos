@@ -262,4 +262,66 @@
             <translation>Schowek</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Sprawdź cudzysłowy w „%1” i spróbuj ponownie.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS nie może znaleźć „%1”. Upewnij się, że nazwa została wpisana poprawnie, i spróbuj ponownie.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Naciśnij Enter, aby zamknąć.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Uruchom</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Przeglądaj</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Wpisz nazwę programu, folderu, dokumentu lub zasobu internetowego, a Wild OS go otworzy.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Otwórz:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otwórz</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Ostatnie</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Uruchom jako administrator</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Lub naciśnij Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anuluj</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Przeglądaj…</translation>
+        </message>
+    </context>
 </TS>

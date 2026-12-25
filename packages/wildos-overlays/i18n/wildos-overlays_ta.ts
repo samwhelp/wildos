@@ -261,4 +261,66 @@
             <translation>கிளிப்போர்டு</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>"%1" இல் உள்ள மேற்கோள் குறிகளைச் சரிபார்த்து, மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS ஆல் "%1" ஐக் கண்டறிய முடியவில்லை. பெயரைச் சரியாக உள்ளிட்டுள்ளீர்களா எனச் சரிபார்த்து, மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>மூட Enter ஐ அழுத்தவும்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>இயக்கு</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>உலாவு</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>ஒரு நிரல், கோப்புறை, ஆவணம் அல்லது இணைய ஆதாரத்தின் பெயரை உள்ளிடவும், Wild OS அதை உங்களுக்காகத் திறக்கும்.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>திற:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>திற</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>சமீபத்தியவை</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>நிர்வாகியாக இயக்கு</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>அல்லது Ctrl+Shift+Enter ஐ அழுத்தவும்</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>சரி</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>உலாவு…</translation>
+        </message>
+    </context>
 </TS>

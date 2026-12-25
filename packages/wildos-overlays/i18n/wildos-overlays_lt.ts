@@ -262,4 +262,66 @@
             <translation>Iškarpinė</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Patikrinkite kabutes tekste „%1“ ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>„Wild OS“ neranda „%1“. Patikrinkite, ar teisingai įvedėte pavadinimą, ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Norėdami uždaryti, paspauskite „Enter“.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Vykdyti</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Naršyti</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Įveskite programos, aplanko, dokumento arba interneto ištekliaus pavadinimą, ir „Wild OS“ jį atidarys.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Atidaryti:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Atidaryti</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Naujausi</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Vykdyti kaip administratorių</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Arba paspauskite Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>Gerai</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Naršyti…</translation>
+        </message>
+    </context>
 </TS>

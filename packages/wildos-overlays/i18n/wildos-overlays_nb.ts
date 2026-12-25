@@ -261,4 +261,66 @@
             <translation>Utklippstavle</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Kontroller anførselstegnene i «%1», og prøv på nytt.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS finner ikke «%1». Kontroller at du skrev navnet riktig, og prøv på nytt.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Trykk Enter for å lukke.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Kjør</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Bla gjennom</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Skriv inn navnet på et program, en mappe, et dokument eller en Internett-ressurs, så åpner Wild OS det for deg.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Åpne:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Åpne</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Nylige</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Kjør som administrator</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Eller trykk Ctrl+Skift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Bla gjennom…</translation>
+        </message>
+    </context>
 </TS>

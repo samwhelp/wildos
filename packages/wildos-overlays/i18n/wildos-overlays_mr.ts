@@ -261,4 +261,66 @@
             <translation>क्लिपबोर्ड</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>"%1" मधील अवतरण चिन्हे तपासा आणि पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS ला "%1" सापडले नाही. तुम्ही नाव बरोबर टाइप केले आहे याची खात्री करा आणि पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>बंद करण्यासाठी Enter दाबा.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>चालवा</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>ब्राउझ करा</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>प्रोग्राम, फोल्डर, दस्तऐवज किंवा इंटरनेट संसाधनाचे नाव टाइप करा आणि Wild OS ते तुमच्यासाठी उघडेल.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>उघडा:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>उघडा</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>अलीकडील</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>प्रशासक म्हणून चालवा</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>किंवा Ctrl+Shift+Enter दाबा</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>ठीक आहे</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करा</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>ब्राउझ करा…</translation>
+        </message>
+    </context>
 </TS>

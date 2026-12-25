@@ -261,4 +261,66 @@
             <translation>క్లిప్‌బోర్డ్</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>"%1"లోని కొటేషన్ గుర్తులను తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS "%1"ను కనుగొనలేకపోయింది. పేరును సరిగ్గా టైప్ చేశారో లేదో చూసుకుని, మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>మూసివేయడానికి Enter నొక్కండి.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>రన్</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>బ్రౌజ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>ప్రోగ్రామ్, ఫోల్డర్, డాక్యుమెంట్ లేదా ఇంటర్నెట్ వనరు పేరును టైప్ చేయండి, Wild OS దాన్ని మీ కోసం తెరుస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>తెరువు:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>తెరువు</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>ఇటీవలివి</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>అడ్మినిస్ట్రేటర్‌గా రన్ చేయి</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>లేదా Ctrl+Shift+Enter నొక్కండి</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>సరే</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>బ్రౌజ్ చేయి…</translation>
+        </message>
+    </context>
 </TS>

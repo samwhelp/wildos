@@ -2,11 +2,11 @@
 # only the account's own file, so these cannot live in /etc/xdg. People can
 # change any of them in Settings.
 #
-# Win+R and Win+S open Start, where typing searches apps, files and
-# settings; the activity shortcuts that held Win+A, Win+Q and Win+S are
-# cleared because Wild OS does not use activities.
+# Win+S opens Start, where typing searches apps, files and settings; the
+# activity shortcuts that held Win+A, Win+Q and Win+S are cleared because
+# Wild OS does not use activities. Win+R is the Run box (below).
 [plasmashell]
-activate application launcher=Meta\tMeta+R\tMeta+S\tAlt+F1,Meta\tAlt+F1,Activate Application Launcher
+activate application launcher=Meta\tMeta+S\tAlt+F1,Meta\tAlt+F1,Activate Application Launcher
 next activity=none,none,Walk through activities
 previous activity=none,none,Walk through activities (Reverse)
 stop current activity=none,Meta+S,Stop Current Activity
@@ -112,6 +112,11 @@ ActiveWindowScreenShot=none
 [services][org.wildos.clipboard.desktop]
 _launch=Meta+V
 Emoji=Meta+.
+
+# Win+R is the Run box, as on Windows. Accounts made before it had Win+R
+# open Start; they get the change once from /usr/libexec/wildos/run-keys.
+[services][org.wildos.rundialog.desktop]
+_launch=Meta+R
 
 [services][org.kde.plasma.emojier.desktop]
 _launch=none

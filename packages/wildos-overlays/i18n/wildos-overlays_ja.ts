@@ -260,4 +260,66 @@
             <translation>クリップボード</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>「%1」の引用符を確認してから、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>「%1」が見つかりません。名前を正しく入力したかどうかを確認してから、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Enter キーを押すと閉じます。</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>ファイル名を指定して実行</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>参照</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>プログラム、フォルダー、ドキュメント、またはインターネット リソースの名前を入力すると、Wild OS が開きます。</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>開く：</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>開く</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>最近使用した項目</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>管理者として実行</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>または Ctrl+Shift+Enter キーを押します</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>参照…</translation>
+        </message>
+    </context>
 </TS>

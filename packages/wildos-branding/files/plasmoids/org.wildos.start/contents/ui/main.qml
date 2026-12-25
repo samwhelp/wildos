@@ -275,6 +275,13 @@ PlasmoidItem {
         start.close();
     }
 
+    // The Run box (Win+R) lives in wildos-session; its program hands the
+    // request to it and ends.
+    function openRun(): void {
+        executable.connectSource("wildos-rundialog");
+        start.close();
+    }
+
     function openSettings(): void {
         if (hasWildSettings) {
             launchApp("org.wildos.settings.desktop", "");

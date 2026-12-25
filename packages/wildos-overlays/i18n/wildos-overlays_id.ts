@@ -260,4 +260,66 @@
             <translation>Papan klip</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Periksa tanda kutip di "%1", lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS tidak dapat menemukan "%1". Pastikan Anda mengetik nama dengan benar, lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Tekan Enter untuk menutup.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Jalankan</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Telusuri</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Ketik nama program, folder, dokumen, atau sumber internet, dan Wild OS akan membukanya untuk Anda.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Buka:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Buka</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Terbaru</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Jalankan sebagai administrator</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Atau tekan Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Telusuri…</translation>
+        </message>
+    </context>
 </TS>

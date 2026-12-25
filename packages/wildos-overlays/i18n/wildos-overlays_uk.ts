@@ -262,4 +262,66 @@
             <translation>Буфер обміну</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Перевірте лапки в «%1» і повторіть спробу.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS не вдається знайти «%1». Перевірте, чи правильно введено ім’я, і повторіть спробу.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Натисніть Enter, щоб закрити.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Виконати</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Огляд</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Введіть ім’я програми, папки, документа або ресурсу Інтернету, і Wild OS його відкриє.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Відкрити:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Відкрити</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Нещодавні</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Запуск від імені адміністратора</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Або натисніть Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Огляд…</translation>
+        </message>
+    </context>
 </TS>

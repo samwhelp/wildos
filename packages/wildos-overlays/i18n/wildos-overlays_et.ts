@@ -261,4 +261,66 @@
             <translation>Lõikelaud</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Kontrollige jutumärke tekstis „%1“ ja proovige uuesti.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS ei leia üksust „%1“. Kontrollige, kas nimi on õigesti sisestatud, ja proovige uuesti.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Sulgemiseks vajutage Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Käivita</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Sirvi</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Sisestage programmi, kausta, dokumendi või internetiressursi nimi ja Wild OS avab selle.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Ava:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Ava</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Hiljutised</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Käivita administraatorina</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Või vajutage Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Sirvi…</translation>
+        </message>
+    </context>
 </TS>

@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Run
+GenericName=Run a program
+Comment=Open a program, folder, document or web address by typing its name
+Icon=system-run
+Exec=/usr/bin/wildos-rundialog
+Categories=System;
+Keywords=run;command;cmd;open;execute;
+StartupNotify=false
+NoDisplay=true
+# Win+R, as on Windows.
+X-KDE-Shortcuts=Meta+R
+X-DBUS-StartupType=Unique
+X-DBUS-ServiceName=org.wildos.rundialog

@@ -261,4 +261,66 @@
             <translation>Área de transferência</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Verifique as aspas em "%1" e tente novamente.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>O Wild OS não encontrou "%1". Verifique se você digitou o nome corretamente e tente novamente.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Pressione Enter para fechar.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Executar</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Procurar</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Digite o nome de um programa, pasta, documento ou recurso da Internet e o Wild OS o abrirá para você.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Abrir:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Abrir</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Recentes</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Executar como administrador</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Ou pressione Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Procurar…</translation>
+        </message>
+    </context>
 </TS>

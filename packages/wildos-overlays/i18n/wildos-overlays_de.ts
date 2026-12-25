@@ -261,4 +261,66 @@
             <translation>Zwischenablage</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Überprüfen Sie die Anführungszeichen in „%1“, und versuchen Sie es erneut.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS kann „%1“ nicht finden. Überprüfen Sie, ob Sie den Namen richtig eingegeben haben, und versuchen Sie es erneut.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Zum Schließen die Eingabetaste drücken.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Ausführen</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Durchsuchen</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Geben Sie den Namen eines Programms, Ordners, Dokuments oder einer Internetressource ein, und Wild OS öffnet es für Sie.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Öffnen:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Öffnen</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Zuletzt verwendet</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Als Administrator ausführen</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Oder Strg+Umschalt+Eingabe drücken</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>OK</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Abbrechen</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Durchsuchen …</translation>
+        </message>
+    </context>
 </TS>

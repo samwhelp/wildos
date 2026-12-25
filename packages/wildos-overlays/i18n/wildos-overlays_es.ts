@@ -261,4 +261,66 @@
             <translation>Portapapeles</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Comprueba las comillas de "%1" e inténtalo de nuevo.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS no encuentra "%1". Asegúrate de que has escrito bien el nombre e inténtalo de nuevo.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Pulsa Intro para cerrar.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Ejecutar</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Examinar</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Escribe el nombre de un programa, una carpeta, un documento o un recurso de Internet y Wild OS lo abrirá.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Abrir:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Abrir</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Recientes</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Ejecutar como administrador</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>O pulsa Ctrl+Mayús+Intro</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>Aceptar</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Examinar…</translation>
+        </message>
+    </context>
 </TS>

@@ -263,4 +263,66 @@
             <translation>Odložišče</translation>
         </message>
     </context>
+    <context>
+        <name>RunApp</name>
+        <message>
+            <source>Check the quotation marks in "%1", and then try again.</source>
+            <translation>Preverite narekovaje v »%1« in poskusite znova.</translation>
+        </message>
+        <message>
+            <source>Wild OS can't find "%1". Make sure you typed the name correctly, and then try again.</source>
+            <translation>Wild OS ne najde »%1«. Preverite, ali ste ime vnesli pravilno, in poskusite znova.</translation>
+        </message>
+        <message>
+            <source>Press Enter to close.</source>
+            <translation>Pritisnite Enter, da zaprete.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RunWindow</name>
+        <message>
+            <source>Run</source>
+            <translation>Zaženi</translation>
+        </message>
+        <message>
+            <source>Browse</source>
+            <translation>Prebrskaj</translation>
+        </message>
+        <message>
+            <source>Type the name of a program, folder, document or internet resource, and Wild OS will open it for you.</source>
+            <translation>Vnesite ime programa, mape, dokumenta ali internetnega vira in Wild OS ga bo odprl.</translation>
+        </message>
+        <message>
+            <source>Open:</source>
+            <translation>Odpri:</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Odpri</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Nedavno</translation>
+        </message>
+        <message>
+            <source>Run as administrator</source>
+            <translation>Zaženi kot skrbnik</translation>
+        </message>
+        <message>
+            <source>Or press Ctrl+Shift+Enter</source>
+            <translation>Ali pritisnite Ctrl+Shift+Enter</translation>
+        </message>
+        <message>
+            <source>OK</source>
+            <translation>V redu</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Prekliči</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Prebrskaj …</translation>
+        </message>
+    </context>
 </TS>

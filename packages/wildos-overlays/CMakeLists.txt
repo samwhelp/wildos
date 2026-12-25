@@ -13,6 +13,9 @@ find_package(KF6WindowSystem REQUIRED)
 find_package(KF6GuiAddons REQUIRED)
 find_package(KF6DBusAddons REQUIRED)
 find_package(KF6Config REQUIRED)
+find_package(KF6KIO REQUIRED)
+find_package(KF6Service REQUIRED)
+find_package(KF6CoreAddons REQUIRED)
 find_package(LayerShellQt REQUIRED)
 find_package(PlasmaWaylandProtocols REQUIRED)
 find_package(WaylandScanner REQUIRED)
@@ -120,9 +123,43 @@ set_target_properties(wildos-session-clipboard PROPERTIES
     INSTALL_RPATH ${CMAKE_INSTALL_FULL_LIBDIR}/wildos)
 install(TARGETS wildos-session-clipboard LIBRARY DESTINATION ${WILDOS_SESSION_PARTS_DIR})
 
-install(TARGETS wildos-clipboard RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
+# Win+R: the Run box, built the same way as the clipboard panel.
+qt_add_library(wildos-rundialog-core SHARED run/runcore.cpp run/runcore.h)
+file(GLOB RUN_QML RELATIVE ${CMAKE_CURRENT_SOURCE_DIR} run/qml/*.qml)
+foreach(file ${RUN_QML})
+    get_filename_component(name ${file} NAME)
+    set_source_files_properties(${file} PROPERTIES QT_RESOURCE_ALIAS ${name})
+endforeach()
+qt_add_qml_module(wildos-rundialog-core
+    URI WildOS.Run
+    NO_PLUGIN
+    OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/WildOS/Run
+    QML_FILES ${RUN_QML}
+    SOURCES run/runapp.cpp run/runapp.h
+)
+target_include_directories(wildos-rundialog-core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/run)
+target_link_libraries(wildos-rundialog-core PUBLIC
+    Qt6::Widgets Qt6::DBus Qt6::Qml Qt6::Quick Qt6::QuickControls2
+    KF6::DBusAddons KF6::ConfigCore KF6::CoreAddons KF6::Service
+    KF6::KIOCore KF6::KIOGui KF6::KIOWidgets
+)
+install(TARGETS wildos-rundialog-core LIBRARY DESTINATION ${WILDOS_PRIVATE_LIBDIR} NAMELINK_SKIP)
+
+qt_add_executable(wildos-rundialog run/main.cpp)
+target_link_libraries(wildos-rundialog PRIVATE wildos-rundialog-core)
+set_target_properties(wildos-rundialog PROPERTIES INSTALL_RPATH ${CMAKE_INSTALL_FULL_LIBDIR}/wildos)
+
+add_library(wildos-session-rundialog MODULE run/part.cpp)
+target_link_libraries(wildos-session-rundialog PRIVATE wildos-rundialog-core)
+set_target_properties(wildos-session-rundialog PROPERTIES
+    OUTPUT_NAME rundialog PREFIX "" AUTOMOC ON
+    INSTALL_RPATH ${CMAKE_INSTALL_FULL_LIBDIR}/wildos)
+install(TARGETS wildos-session-rundialog LIBRARY DESTINATION ${WILDOS_SESSION_PARTS_DIR})
+
+install(TARGETS wildos-clipboard wildos-rundialog RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES
     data/org.wildos.clipboard.desktop
+    data/org.wildos.rundialog.desktop
     DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 install(FILES data/klipperrc DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/xdg)
 # Plasma reads the on-screen display from its shell package only; this shim
