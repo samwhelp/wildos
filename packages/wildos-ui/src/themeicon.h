@@ -59,6 +59,8 @@ public:
     void paint(QPainter *painter) override;
     // Draws the icon again at the next frame.
     void refresh();
+    // Draws it now, ahead of a window that is built but not shown yet.
+    void drawAhead();
 
 protected:
     void itemChange(ItemChange change, const ItemChangeData &data) override;
@@ -76,6 +78,7 @@ private:
     void afterPaint(bool blank);
     void reload();
     void reloadSoon();
+    bool onScreen() const;
     QString directFile() const;
     QImage render(qreal dpr, bool *blank);
     // The icon as last read from its file directly, once the loader's own
@@ -97,5 +100,10 @@ private:
     // What paint() copies, in device pixels, made by updatePolish().
     QImage m_frame;
     qreal m_frameDpr = 1.0;
+    // The item size m_frame was drawn ahead for, empty when it was not or
+    // the icon has changed since.
+    QSizeF m_aheadSize;
+    QString m_aheadLook;
+    bool m_aheadAsked = false;
     QMutex m_frameLock;
 };

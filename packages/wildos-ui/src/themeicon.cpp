@@ -5,9 +5,11 @@
 #include <QElapsedTimer>
 #include <QFile>
 #include <QFileInfo>
+#include <QGuiApplication>
 #include <QHash>
 #include <QImage>
 #include <QMutex>
+#include <QPalette>
 #include <QPainter>
 #include <QPixmap>
 #include <QPointer>
@@ -269,6 +271,68 @@ private:
 
     QTimer m_timer;
     QElapsedTimer m_last;
+    QList<QPointer<ThemeIcon>> m_waiting;
+};
+
+// The scale icons were last drawn at in this process, a better guess for a
+// window not on screen yet than its screen's, which Wayland rounds up.
+qreal &lastDpr()
+{
+    static qreal dpr = 0;
+    return dpr;
+}
+
+// The icon theme and colours in use: an icon drawn ahead under others is
+// drawn again.
+QString currentLook()
+{
+    return QIcon::themeName() + QLatin1Char('/') + QString::number(QGuiApplication::palette().cacheKey());
+}
+
+// A pop-up built ahead of its first opening (Start) still drew every icon in
+// the first frame of that opening, tens of milliseconds in one go. Icons
+// whose window is not shown are drawn here instead, a few milliseconds at a
+// time once the process has been quiet for a while, so it adds nothing to
+// signing in.
+class Ahead : public QObject
+{
+public:
+    static Ahead &instance()
+    {
+        static auto *ahead = new Ahead;
+        return *ahead;
+    }
+
+    void add(ThemeIcon *icon)
+    {
+        m_waiting.append(icon);
+        m_timer.start(quiet);
+    }
+
+private:
+    static constexpr int quiet = 4000;
+
+    Ahead()
+    {
+        m_timer.setSingleShot(true);
+        connect(&m_timer, &QTimer::timeout, this, &Ahead::run);
+    }
+
+    void run()
+    {
+        QElapsedTimer spent;
+        spent.start();
+        while (!m_waiting.isEmpty() && spent.elapsed() < 3) {
+            if (const auto icon = m_waiting.takeFirst()) {
+                icon->drawAhead();
+            }
+        }
+        if (!m_waiting.isEmpty()) {
+            m_timer.start(30);
+        }
+    }
+
+    QTimer m_timer;
     QList<QPointer<ThemeIcon>> m_waiting;
 };
 
@@ -559,7 +623,8 @@ void ThemeIcon::itemChange(ItemChange change, const ItemChangeData &data)
                     reloadSoon();
                 }
             });
-            refresh();
+            // What was drawn ahead still holds; updatePolish checks it.
+            polish();
         }
     } else if (change == ItemVisibleHasChanged && data.boolValue) {
         reloadSoon();
@@ -571,7 +636,36 @@ void ThemeIcon::itemChange(ItemChange change, const ItemChangeData &data)
 
 void ThemeIcon::refresh()
 {
+    m_aheadSize = QSizeF();
     polish();
+    if (!m_aheadAsked && !onScreen()) {
+        m_aheadAsked = true;
+        Ahead::instance().add(this);
+    }
+}
+
+bool ThemeIcon::onScreen() const
+{
+    return window() && window()->isVisible();
+}
+
+void ThemeIcon::drawAhead()
+{
+    m_aheadAsked = false;
+    if (onScreen() || width() <= 0 || height() <= 0) {
+        return;
+    }
+    const qreal dpr = lastDpr() > 0 ? lastDpr() : window() ? window()->effectiveDevicePixelRatio() : 1.0;
+    bool blank = false;
+    QImage frame = render(dpr, &blank);
+    if (blank || frame.isNull()) {
+        return;
+    }
+    QMutexLocker locker(&m_frameLock);
+    m_frame = std::move(frame);
+    m_frameDpr = dpr;
+    m_aheadSize = size();
+    m_aheadLook = currentLook();
 }
 
 void ThemeIcon::geometryChange(const QRectF &newGeometry, const QRectF &oldGeometry)
@@ -586,6 +680,14 @@ void ThemeIcon::updatePolish()
 {
     QQuickPaintedItem::updatePolish();
     const qreal dpr = window() ? window()->effectiveDevicePixelRatio() : 1.0;
+    lastDpr() = dpr;
+    if (!m_aheadSize.isEmpty() && m_aheadSize == size() && qFuzzyCompare(m_frameDpr, dpr) && m_aheadLook == currentLook()) {
+        m_aheadSize = QSizeF();
+        update();
+        afterPaint(false);
+        return;
+    }
+    m_aheadSize = QSizeF();
     bool blank = false;
     QImage frame = render(dpr, &blank);
     {

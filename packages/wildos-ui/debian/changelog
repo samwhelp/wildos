@@ -1,3 +1,10 @@
+wildos-ui (0.1.96) trixie; urgency=medium
+
+  * The icons in Start are drawn while the PC is quiet after signing in, not
+    all at once the first time it opens.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 25 Dec 2026 13:06:43 +0000
+
 wildos-ui (0.1.95) trixie; urgency=medium
 
   * The certificates Windows programs are signed with, for checking who
